@@ -1,0 +1,52 @@
+# Pass 2, 2026-12-25. Rated question by question from the source notes, starting with question 4 and with the
+# claims in reverse order. Not blind: the pass 1 scores were still in the rater's context.
+allergy:
+  distinct: {score: 1, state: mixed, note: "Contact with farm microbes fits, worms do not."}
+  cause: {score: 2, state: mixed, note: "Natural comparison plus mouse mechanism. No long-term human trial in these sources."}
+  modern: {score: 2, state: supported, note: "Large measured difference in farm dust, wider change described by experts."}
+  ancestral: {score: 1, state: untested, note: "No source measures past exposure and links it to immunity."}
+myopia:
+  distinct: {score: 0, state: untested, note: "No source states a prediction that light biology or schooling would not also make."}
+  cause: {score: 3, state: supported, note: "Trial, pooled trials and cohorts agree on new cases."}
+  modern: {score: 1, state: mixed, note: "Only reported differences between modern countries. No source compares with the past."}
+  ancestral: {score: 1, state: untested, note: "Eyes do not fossilise. One survey of living groups."}
+notifications:
+  distinct: {score: 0, state: untested, note: "No distinct prediction found."}
+  cause: {score: 2, state: mixed, note: "One trial helps, but it blocked internet, not notifications."}
+  modern: {score: 3, state: supported, note: "New by definition."}
+  ancestral: {score: 1, state: untested, note: "Reasoning only."}
+snakes-cars:
+  distinct: {score: 0, state: contradicted, note: "The best-known distinct prediction failed in 22 of 32 experiments, and modern weapons are detected as fast as snakes."}
+  cause: {score: 1, state: mixed, note: "Infant attention supports it, adult conditioning mostly does not."}
+  modern: {score: 3, state: supported, note: "New by definition, with a much larger death toll."}
+  ancestral: {score: 2, state: supported, note: "Foragers and other primates agree."}
+chronic-stress:
+  distinct: {score: 0, state: contradicted, note: "Wild baboons also pay a cost for long-lasting stress."}
+  cause: {score: 1, state: mixed, note: "Observational and modest."}
+  modern: {score: 1, state: mixed, note: "Duration compared with the past is assumed."}
+  ancestral: {score: 0, state: contradicted, note: "The sources found point against a past with only brief stress."}
+social-comparison:
+  distinct: {score: 0, state: untested, note: "No distinct prediction found."}
+  cause: {score: 2, state: mixed, note: "Good experiments, small and disputed effects."}
+  modern: {score: 2, state: supported, note: "New medium. Amount of upward comparison not measured against the past."}
+  ancestral: {score: 1, state: mixed, note: "Two small-scale communities point different ways."}
+loneliness:
+  distinct: {score: 0, state: untested, note: "Kin and friends are not compared."}
+  cause: {score: 1, state: mixed, note: "Weak correlational link in one preprint."}
+  modern: {score: 1, state: untested, note: "Assumed."}
+  ancestral: {score: 1, state: mixed, note: "Adult siblings often live together, but most band members are not close kin."}
+inactivity:
+  distinct: {score: 1, state: untested, note: "A specific idea about resting posture exists but its health effect is untested."}
+  cause: {score: 2, state: mixed, note: "Trials on a risk factor are strong. The size of the mortality effect is debated."}
+  modern: {score: 3, state: supported, note: "Large gap in activity, although resting time is similar."}
+  ancestral: {score: 3, state: supported, note: "Anatomy, fossils and living societies."}
+sleep-light:
+  distinct: {score: 1, state: mixed, note: "Holds in one pair of communities, fails in broader comparisons."}
+  cause: {score: 2, state: mixed, note: "Later is supported by experiments. Less is not supported overall."}
+  modern: {score: 3, state: supported, note: "New by definition."}
+  ancestral: {score: 2, state: supported, note: "Several societies recorded, none of them ancestral."}
+sugar-fat:
+  distinct: {score: 1, state: mixed, note: "Newborn liking fits. The strongest trial points to other food features."}
+  cause: {score: 2, state: mixed, note: "Food environment yes, evolved liking not isolated."}
+  modern: {score: 2, state: supported, note: "Broad comparison with estimated intake."}
+  ancestral: {score: 2, state: supported, note: "Foragers and apes agree. How scarce sweet food was is uncertain."}
