@@ -4,6 +4,8 @@ gatherUsageStats = false
 [server]
 # Skip the first-run email question, so the app starts straight away.
 showEmailPrompt = false
+# Only this computer can open the app, not other devices on the same network.
+address = "localhost"
 
 [client]
 toolbarMode = "minimal"
