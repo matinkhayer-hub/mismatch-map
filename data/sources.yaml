@@ -494,6 +494,22 @@
   past: One living group used to form a hypothesis.
   use: Shows that rest itself is not new, which narrows the mismatch claim.
 
+- id: edwards2023
+  section: topic
+  authors: [Edwards, Deenmamode, Griffiths]
+  et_al: true
+  year: 2023
+  title: "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials"
+  venue: British Journal of Sports Medicine
+  doi: 10.1136/bjsports-2022-106503
+  kind: meta-analysis of randomized trials
+  access: abstract
+  finding: Programmes of regular exercise lowered resting blood pressure in randomized trials. Aerobic training lowered the upper value by about 4.5 mm Hg on average.
+  sample: 270 trials, 15,827 participants.
+  limits: Only the abstract was read. Blood pressure is a risk factor, not heart disease or death itself.
+  past: Says nothing about the past.
+  use: Experimental evidence that activity changes a cause of heart disease.
+
 # ---------------------------------------------------------------- topic: loneliness
 - id: cacioppo2014
   section: topic
@@ -586,6 +602,22 @@
   limits: Only the abstract was read. Observational, and earlier poor health influenced the results.
   past: Says nothing about the past.
   use: Shows that social disconnection matters today. It does not test distance from family.
+
+- id: dahal2026
+  section: topic
+  authors: [Dahal, Subedi, Bhadra]
+  et_al: true
+  year: 2026
+  title: "Migration of Young Children and its Effect on Loneliness of Left Behind Parents: An Integrative Review with Meta-Analysis"
+  venue: Research Square (preprint)
+  doi: 10.21203/rs.3.rs-12021882/v1
+  kind: meta-analysis, preprint
+  access: abstract
+  finding: Parents whose adult children had moved away reported somewhat more loneliness. The link became weak once one influential study was removed.
+  sample: Ten quantitative studies in the pooled analysis.
+  limits: Only the abstract was read. Not peer reviewed yet, correlational, and about parents who stay, not people who leave.
+  past: Says nothing about the past.
+  use: The only source here that directly tests distance from family.
 
 # ---------------------------------------------------------------- topic: social comparison
 - id: mccomb2023

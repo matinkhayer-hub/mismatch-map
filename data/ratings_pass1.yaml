@@ -1,0 +1,52 @@
+# Pass 1, 2026-12-25. Rated claim by claim. Not edited after pass 2.
+# state: supported | mixed | untested | contradicted
+sugar-fat:
+  ancestral: {score: 2, state: supported, note: "Apes and nearly all warm-climate foragers seek honey, and newborns accept sweetness. Sugar was not absent, though."}
+  modern: {score: 2, state: supported, note: "Food intake and ultra-processed share rise with development, but intake is estimated."}
+  cause: {score: 2, state: mixed, note: "A trial shows the food environment causes overeating, but sugar and fat were matched."}
+  distinct: {score: 1, state: mixed, note: "Early liking for sweetness fits. The famine version is disputed. Speed of eating and price predict overeating too."}
+sleep-light:
+  ancestral: {score: 2, state: supported, note: "Several societies without electric light have been recorded."}
+  modern: {score: 3, state: supported, note: "Electric light did not exist."}
+  cause: {score: 2, state: mixed, note: "Experiments show later body clocks. Comparisons do not show shorter sleep overall."}
+  distinct: {score: 1, state: mixed, note: "Longer sleep without electricity mostly failed, but stronger daily rhythms were found."}
+inactivity:
+  ancestral: {score: 3, state: supported, note: "Fossil anatomy and several living societies agree."}
+  modern: {score: 3, state: supported, note: "Very large measured gap in moderate and vigorous activity."}
+  cause: {score: 2, state: mixed, note: "Trials lower blood pressure and cohorts show a strong link, but twin data suggest confounding for mortality."}
+  distinct: {score: 1, state: untested, note: "Ordinary physiology predicts the same harm. The active rest idea is untested, and the energy version failed."}
+loneliness:
+  ancestral: {score: 1, state: contradicted, note: "Most members of foraging bands are not close kin, although siblings often live together."}
+  modern: {score: 1, state: untested, note: "No source measured distance from kin against a past baseline."}
+  cause: {score: 1, state: mixed, note: "One preprint finds a weak link in parents. Loneliness is lowest in northern Europe."}
+  distinct: {score: 0, state: untested, note: "No test separates kin from other close ties."}
+social-comparison:
+  ancestral: {score: 1, state: mixed, note: "Status mattered in one community and was unrelated to stress in another."}
+  modern: {score: 2, state: supported, note: "Social media is new, but constant exposure to better-off people is assumed."}
+  cause: {score: 2, state: mixed, note: "Small immediate effects in experiments, small gain from leaving Facebook, null average in another meta-analysis."}
+  distinct: {score: 0, state: untested, note: "No test compares a small-group explanation with general comparison theory."}
+chronic-stress:
+  ancestral: {score: 1, state: contradicted, note: "Long-lasting stress is found in wild animals and food-insecure small-scale communities."}
+  modern: {score: 1, state: mixed, note: "Kinds of stressor differ. Longer duration has not been shown."}
+  cause: {score: 1, state: mixed, note: "Modest observational link between job strain and heart disease."}
+  distinct: {score: 0, state: contradicted, note: "Natural conditions should spare animals from chronic stress costs. Baboon data go against that."}
+snakes-cars:
+  ancestral: {score: 2, state: supported, note: "Snake danger is recorded in foragers and across primates."}
+  modern: {score: 3, state: supported, note: "Cars are new and kill far more people than snakes."}
+  cause: {score: 1, state: mixed, note: "Infants attend to snakes, but most conditioning studies do not support easier fear learning."}
+  distinct: {score: 1, state: mixed, note: "Infant results fit. Conditioning and modern-weapon results do not."}
+notifications:
+  ancestral: {score: 1, state: untested, note: "General reasoning only."}
+  modern: {score: 3, state: supported, note: "Phone notifications did not exist."}
+  cause: {score: 2, state: mixed, note: "Short-term cost in the laboratory and a gain when mobile internet is blocked."}
+  distinct: {score: 0, state: untested, note: "Any account of limited attention predicts the same."}
+myopia:
+  ancestral: {score: 1, state: untested, note: "Past eyesight is unknown. Low rates in two groups with little schooling."}
+  modern: {score: 2, state: supported, note: "Children in high-myopia countries report less time outdoors."}
+  cause: {score: 3, state: supported, note: "Trials and cohort studies agree that outdoor time lowers new cases."}
+  distinct: {score: 1, state: untested, note: "Light biology and schooling explain the pattern without evolution."}
+allergy:
+  ancestral: {score: 1, state: untested, note: "General statements about microbes humans lived with."}
+  modern: {score: 2, state: supported, note: "Measured in farm homes, and reviewed by experts for wider changes."}
+  cause: {score: 2, state: mixed, note: "Farm dust result has a mechanism. The parasite part is not supported."}
+  distinct: {score: 1, state: mixed, note: "Microbe prediction fits, parasite prediction fails."}
