@@ -1,0 +1,1082 @@
+# Every source used in this project. docs/research.md is generated from this file.
+# access: what was actually read.
+#   full      = whole text read
+#   sections  = full text opened; abstract, key results and limits read, not every page
+#   abstract  = only the abstract was available or read
+#   transcript = video transcript read from start to end
+#   webpage   = web page read
+# past: what the study can and cannot say about ancestral humans.
+
+# ---------------------------------------------------------------- theory
+- id: lloyd2024
+  section: theory
+  authors: [Lloyd, Rao, Wilson, Sober]
+  year: 2024
+  title: "Evolutionary Mismatch and How To Evaluate It: A Basic Tutorial"
+  venue: This View of Life
+  doi: 10.5281/zenodo.13966113
+  kind: conceptual paper
+  access: sections
+  finding: A mismatch case needs a named trait, an ancestral environment, a modern environment, evidence of harm in the modern one, evidence the trait existed in the past, and a mechanism that links the trait to the harm.
+  sample: Not an empirical study. Written by biologists and philosophers after a working group of about 40 scientists.
+  limits: Written mostly in 2012 and published in 2024 in a small journal hosted on Zenodo, with one author closely tied to the venue.
+  past: Says what evidence about the past is needed. Gives no new data about the past.
+  use: The four rating questions are a simplified version of its evidence list.
+- id: lea2023
+  section: theory
+  authors: [Lea, Clark, Dahl]
+  et_al: true
+  year: 2023
+  title: Applying an evolutionary mismatch framework to understand disease susceptibility
+  venue: PLOS Biology
+  doi: 10.1371/journal.pbio.3002311
+  kind: essay
+  access: sections
+  finding: "Sets three tests: the condition is more common in the novel environment, it tracks a specific environmental variable, and a mechanism connects the two. The authors say the first two tests are often met for heart disease, while clear genetic cases of the third are rare."
+  sample: Not an empirical study. The authors run health projects with subsistence-level communities.
+  limits: The authors favour the framework, and most examples are physical diseases, not psychology.
+  past: Warns that subsistence-level groups are a proxy, are not ancestral populations, and were never perfectly matched to their environment.
+  use: Supports scoring exposure, cause and mechanism separately.
+- id: griffiths2023
+  section: theory
+  authors: [Griffiths, Bourrat]
+  year: 2023
+  title: Integrating evolutionary, developmental and physiological mismatch
+  venue: Evolution, Medicine, and Public Health
+  doi: 10.1093/emph/eoad023
+  kind: conceptual paper
+  access: full
+  finding: Mismatch can arise over evolution, during development, or in day-to-day physiology. A bad fit between a person and an environment is therefore not automatically an evolutionary mismatch.
+  sample: Not an empirical study.
+  limits: Clarifies concepts and does not test any claim.
+  past: Treats the ancestral environment as a set of statistical parameters, not one place or time.
+  use: Developmental mismatch is listed as a rival explanation where it fits.
+- id: gurven2020
+  section: theory
+  authors: [Gurven, Lieberman]
+  year: 2020
+  title: "WEIRD bodies: Mismatch, medicine and missing diversity"
+  venue: Evolution and Human Behavior
+  doi: 10.1016/j.evolhumbehav.2020.04.001
+  kind: review
+  access: sections
+  finding: Medicine relies heavily on people in rich industrial countries. The authors defend mismatch as useful but reject simple versions such as the paleo diet.
+  sample: A count of study populations in major journals plus a narrative review.
+  limits: Both authors work within the mismatch framework, and the review is not systematic.
+  past: Notes that many recent environmental changes improved health and survival, so new does not mean worse.
+  use: Supports the warning that evolved does not mean healthy or good.
+- id: hoogland2022
+  section: theory
+  authors: [Hoogland, Ploeger]
+  year: 2022
+  title: "Two Different Mismatches: Integrating the Developmental and the Evolutionary-Mismatch Hypothesis"
+  venue: Perspectives on Psychological Science
+  doi: 10.1177/17456916221078318
+  kind: conceptual review
+  access: sections
+  finding: Lists sleep, inactivity, light, social cohesion and information overload as proposed mismatches for mental health, and counts lifestyle treatment trials as support.
+  sample: Not an empirical study.
+  limits: A treatment that helps does not show that a mismatch caused the problem. The paper gives little space to that gap.
+  past: Relies on general statements about hunter-gatherer life.
+  use: An example of the reasoning step that question 4 is designed to catch.
+- id: li2017
+  section: theory
+  authors: [Li, van Vugt, Colarelli]
+  year: 2018
+  title: "The Evolutionary Mismatch Hypothesis: Implications for Psychological Science"
+  venue: Current Directions in Psychological Science
+  doi: 10.1177/0963721417731378
+  kind: review
+  access: abstract
+  finding: Argues that psychological mechanisms can misfire when modern inputs differ in amount or intensity, or no longer signal what they used to.
+  sample: Not an empirical study.
+  limits: Only the abstract was read. A corrigendum was published in 2019.
+  past: Assumes, rather than tests, what past inputs were like.
+  use: The clearest short statement of the psychological version of the hypothesis.
+- id: eaton1988
+  section: theory
+  authors: [Eaton, Konner, Shostak]
+  year: 1988
+  title: "Stone agers in the fast lane: Chronic degenerative diseases in evolutionary perspective"
+  venue: The American Journal of Medicine
+  doi: 10.1016/0002-9343(88)90113-1
+  kind: review
+  access: abstract
+  finding: An influential early statement that human genes have hardly changed while culture has, producing diseases that are rare among people who live as our pre-farming ancestors did.
+  sample: Not an empirical study.
+  limits: Only the abstract was read. Its claim of near-zero genetic change is disputed by later work (see bolhuis2011).
+  past: Treats present-day foragers as reflecting pre-farming life, which later authors caution against.
+  use: Shows where the popular version of the idea comes from.
+- id: bolhuis2011
+  section: theory
+  critique: true
+  authors: [Bolhuis, Brown, Richardson, Laland]
+  year: 2011
+  title: "Darwin in Mind: New Opportunities for Evolutionary Psychology"
+  venue: PLoS Biology
+  doi: 10.1371/journal.pbio.1001109
+  kind: critical essay
+  access: sections
+  finding: Human genes kept changing in the last 50,000 years, Pleistocene environments were not stable, and studies that confirm a predicted behaviour do not by themselves test the evolutionary story behind it.
+  sample: Not an empirical study.
+  limits: Targets one school of evolutionary psychology. The authors still think evolutionary hypotheses are useful.
+  past: Argues that there was no single stable ancestral environment.
+  use: The main reason for question 4, which asks whether the evolutionary explanation predicts something its rivals do not.
+- id: laland2006
+  section: theory
+  critique: true
+  authors: [Laland, Brown]
+  year: 2006
+  title: Niche construction, human behavior, and the adaptive-lag hypothesis
+  venue: Evolutionary Anthropology
+  doi: 10.1002/evan.20093
+  kind: critical essay
+  access: abstract
+  finding: Argues that people mostly build environments that suit them and buffer the rest through culture, so humans need not be unusually mismatched today.
+  sample: Not an empirical study.
+  limits: Only the abstract was read. The argument is theoretical.
+  past: Challenges the assumption of a large gap between past and present fit.
+  use: Reminds readers that a modern environment can also fit people better than a past one.
+
+# ---------------------------------------------------------------- lectures
+- id: stearns-intro
+  section: lecture
+  authors: [Stearns]
+  year: 2015
+  date: "2015-09-01"
+  title: "8.1 - Mismatch: Introduction"
+  venue: YaleCourses, YouTube
+  url: https://www.youtube.com/watch?v=07i6lyNMeKk
+  kind: university lecture
+  access: transcript
+  finding: Mismatch follows from biology changing more slowly than culture. The lecture lists many proposed mismatch diseases and warns that simple explanations often mislead because effects depend on genes and environment together.
+  sample: Lecture, about 7 minutes.
+  limits: Lists conditions without rating the evidence for each. Read as an automatic transcript.
+  past: General statements only.
+  use: Shows how the idea is taught, and that a list of diseases is not evidence for each one.
+- id: stearns-evidence
+  section: lecture
+  authors: [Stearns]
+  year: 2015
+  date: "2015-09-01"
+  title: "8.2 - Mismatch: Evidence from time and space"
+  venue: YaleCourses, YouTube
+  url: https://www.youtube.com/watch?v=JWGd-Uzj2Ko
+  kind: university lecture
+  access: transcript
+  finding: Presents migration and rapid historical change as natural comparisons, and lactase persistence as proof that humans kept evolving after farming began.
+  sample: Lecture, about 10 minutes.
+  limits: Migrants differ from non-migrants in many ways, so these comparisons cannot isolate a cause. Read as an automatic transcript.
+  past: Lactase persistence is direct genetic evidence of recent change, unlike most behavioural claims.
+  use: Shows two kinds of evidence that can test a mismatch claim.
+- id: carta-activity
+  section: lecture
+  authors: [Lieberman, Raichlen]
+  year: 2021
+  date: "2021-07-07"
+  title: Running and the Brain - The Evolution of Human Physical Activity
+  venue: University of California Television (CARTA), YouTube
+  url: https://www.youtube.com/watch?v=9LI26Mgd2dg
+  kind: research symposium talks
+  access: transcript
+  finding: Lieberman argues that human anatomy shows selection for walking and running, and that inactivity is a mismatch. Raichlen says why selection would link activity to brain health is still an open question.
+  sample: Two talks, about 49 minutes together.
+  limits: Mortality graphs shown are observational. The speakers present mostly their own work.
+  past: Uses fossils and anatomy, which are direct evidence about ancestors, as well as living foragers.
+  use: Evidence about the past for the physical inactivity claim.
+- id: siegel-talk
+  section: lecture
+  authors: [Siegel]
+  year: 2016
+  date: "2016-04-30"
+  title: Natural Sleep and Its Seasonal Variations in Three Pre-Industrial Societies
+  venue: UCLA BEC, YouTube
+  url: https://www.youtube.com/watch?v=3htDWP4mTXQ
+  kind: university seminar
+  access: transcript
+  finding: Siegel explains his field data from three societies without electric light. They slept about 6 to 7 hours, stayed up for hours after sunset, and rarely complained of insomnia. He reports that critics say these groups may not be representative.
+  sample: 94 people, 1,165 days of recording, as stated in the talk.
+  limits: The speaker is defending his own study. Read as an automatic transcript.
+  past: He calls the groups the best available estimate, not a record of ancestral sleep.
+  use: Main challenge to the idea that people used to sleep much more.
+
+# ---------------------------------------------------------------- topic: sugar and fat
+- id: hall2019
+  section: topic
+  authors: [Hall, Ayuketah, Brychta]
+  et_al: true
+  year: 2019
+  title: "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake"
+  venue: Cell Metabolism
+  doi: 10.1016/j.cmet.2019.05.008
+  kind: randomized crossover trial
+  access: sections
+  finding: People ate about 500 kcal a day more on an ultra-processed diet than on an unprocessed one, although the meals offered were matched for calories, sugar, fat, salt and fibre. They also ate the ultra-processed meals faster.
+  sample: 20 adults living in a research hospital, two weeks on each diet.
+  limits: Small, short, and artificial. It was not designed to find out which feature of the food caused the difference.
+  past: Says nothing about the past.
+  use: Strong evidence that the modern food environment can cause overeating, but because sugar and fat were matched it does not show that cravings for them are the reason.
+- id: breslin2013
+  section: topic
+  authors: [Breslin]
+  year: 2013
+  title: An evolutionary perspective on food and human taste
+  venue: Current Biology
+  doi: 10.1016/j.cub.2013.04.010
+  kind: narrative review
+  access: sections
+  finding: Newborns accept sweet tastes and reject bitter ones, and taste helped ancestors find nutrients and avoid toxins. Learning can also reverse these early likes and dislikes.
+  sample: Narrative review.
+  limits: Not systematic. The link from taste to modern disease is argued, not tested.
+  past: Infers past diets from living apes and the settings early humans lived in.
+  use: Supports an early-appearing liking for sweetness.
+- id: marlowe2014
+  section: topic
+  authors: [Marlowe, Berbesque, Wood]
+  et_al: true
+  year: 2014
+  title: Honey, Hadza, hunter-gatherers, and human evolution
+  venue: Journal of Human Evolution
+  doi: 10.1016/j.jhevol.2014.03.006
+  kind: field study and cross-cultural comparison
+  access: abstract
+  finding: Nearly all warm-climate foragers eat honey, and Hadza adults rank it as their favourite food. It supplies a substantial share of their calories.
+  sample: Hadza of Tanzania plus published records of other foraging societies.
+  limits: Only the abstract was read.
+  past: Living great apes also take honey, which suggests an old liking. The authors think early hominins collected less than living foragers do.
+  use: Supports a widespread liking for sweet food, and also shows that concentrated sugar was not absent from forager diets.
+- id: difeliceantonio2018
+  section: topic
+  authors: [DiFeliceantonio, Coppin, Rigoux]
+  et_al: true
+  year: 2018
+  title: Supra-Additive Effects of Combining Fat and Carbohydrate on Food Reward
+  venue: Cell Metabolism
+  doi: 10.1016/j.cmet.2018.05.018
+  kind: laboratory experiment with brain imaging
+  access: abstract
+  finding: People offered more money for foods combining fat and carbohydrate than for equally liked, equal-calorie foods with only one of them.
+  sample: Adults in a laboratory. The abstract gives no sample size.
+  limits: Only the abstract was read. Willingness to pay in a scanner is not the same as overeating.
+  past: Does not test anything about the past.
+  use: Suggests that a food mix common today has unusual reward value.
+- id: speakman2008
+  section: topic
+  critique: true
+  authors: [Speakman]
+  year: 2008
+  title: "Thrifty genes for obesity, an attractive but flawed idea, and an alternative perspective: the 'drifty gene' hypothesis"
+  venue: International Journal of Obesity
+  doi: 10.1038/ijo.2008.161
+  kind: theoretical critique
+  access: abstract
+  finding: Argues that famines did not select strongly enough for fat-storing genes, and that an absence of selection against obesity could explain why some people are predisposed to it.
+  sample: Not a new data set.
+  limits: Only the abstract was read. The alternative is itself a hypothesis.
+  past: Uses reasoning about famine survival and fertility, not direct measurements of ancestors.
+  use: A serious alternative to the famine version of the mismatch story.
+- id: mcgrosky2025
+  section: topic
+  authors: [McGrosky, Luke, Arab]
+  et_al: true
+  year: 2025
+  title: Energy expenditure and obesity across the economic spectrum
+  venue: Proceedings of the National Academy of Sciences
+  doi: 10.1073/pnas.2420902122
+  kind: cross-population comparison
+  access: sections
+  finding: Body fat rises with economic development, but lower energy expenditure accounts for only about a tenth of that rise. Where data existed, a larger share of ultra-processed food went with more body fat.
+  sample: 4,213 adults in 34 populations, from foragers to industrial societies. Diet data covered 25 populations.
+  limits: Cross-sectional, and intake was estimated instead of measured directly.
+  past: Describes living populations only.
+  use: Shows that the food difference between societies matters, and that food probably matters more than activity for body fat.
+
+# ---------------------------------------------------------------- topic: sleep and light
+- id: yetish2015
+  section: topic
+  critique: true
+  authors: [Yetish, Kaplan, Gurven]
+  et_al: true
+  year: 2015
+  title: Natural Sleep and Its Seasonal Variations in Three Pre-industrial Societies
+  venue: Current Biology
+  doi: 10.1016/j.cub.2015.09.046
+  kind: field study with wrist monitors
+  access: sections
+  finding: Hadza, San and Tsimane adults without electric light slept 5.7 to 7.1 hours, near the low end of industrial societies, and fell asleep on average 3.3 hours after sunset.
+  sample: 94 adults in three societies.
+  limits: Wrist monitors estimate sleep from movement. Three groups cannot represent all non-industrial life.
+  past: The authors suggest the shared pattern reflects pre-modern sleep. That is an inference from living people.
+  use: The strongest evidence against the claim that people without electric light sleep much longer.
+- id: delaiglesia2015
+  section: topic
+  authors: [de la Iglesia, Fernández-Duque, Golombek]
+  et_al: true
+  year: 2015
+  title: Access to Electric Light Is Associated with Shorter Sleep Duration in a Traditionally Hunter-Gatherer Community
+  venue: Journal of Biological Rhythms
+  doi: 10.1177/0748730415590702
+  kind: field comparison of two communities
+  access: sections
+  finding: In two Toba/Qom communities, the one without electricity slept about 43 minutes longer in summer and 56 minutes longer in winter, because people fell asleep earlier.
+  sample: Two communities in Argentina, one week in each of two seasons.
+  limits: Not an experiment. The community with electricity also had televisions and more comfortable homes. The summer difference was described only as a tendency.
+  past: Compares neighbours with a shared background, which is better than comparing distant cultures, but both live today.
+  use: The best field evidence for the claim.
+- id: wright2013
+  section: topic
+  authors: [Wright, McHill, Birks]
+  et_al: true
+  year: 2013
+  title: Entrainment of the Human Circadian Clock to the Natural Light-Dark Cycle
+  venue: Current Biology
+  doi: 10.1016/j.cub.2013.06.039
+  kind: within-person field experiment
+  access: sections
+  finding: After a week of camping with only natural light, people's body clocks moved earlier and lined up with sunset and sunrise.
+  sample: 8 adults, one summer, Colorado.
+  limits: Very small. Camping changes daytime light, activity and social life as well as evening light.
+  past: Shows how a modern body responds to natural light, not how ancestors slept.
+  use: Supports an effect of light on sleep timing.
+- id: chang2015
+  section: topic
+  authors: [Chang, Aeschbach, Duffy]
+  et_al: true
+  year: 2015
+  title: Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness
+  venue: Proceedings of the National Academy of Sciences
+  doi: 10.1073/pnas.1418490112
+  kind: laboratory crossover experiment
+  access: abstract
+  finding: Reading on a light-emitting device before bed delayed the body clock, lowered melatonin and lengthened the time to fall asleep, compared with a printed book.
+  sample: Adults in a sleep laboratory. The abstract gives no sample size.
+  limits: Only the abstract was read. Laboratory lighting and schedules differ from home life.
+  past: Says nothing about the past.
+  use: Causal evidence that evening light affects sleep timing.
+- id: phillips2019
+  section: topic
+  authors: [Phillips, Vidafar, Burns]
+  et_al: true
+  year: 2019
+  title: High sensitivity and interindividual variability in the response of the human circadian system to evening light
+  venue: Proceedings of the National Academy of Sciences
+  doi: 10.1073/pnas.1901824116
+  kind: laboratory dose-response experiment
+  access: abstract
+  finding: Ordinary indoor light levels in the evening delayed the rise of melatonin, and the most and least sensitive people differed more than tenfold.
+  sample: Adults in a laboratory. The abstract, as retrieved, gives no clear sample size.
+  limits: Only the abstract was read. Melatonin timing is not the same as lost sleep.
+  past: Says nothing about the past.
+  use: Shows that normal home lighting is enough to affect the clock, and that effects vary widely.
+- id: samson2017
+  section: topic
+  critique: true
+  authors: [Samson, Manus, Krystal]
+  et_al: true
+  year: 2017
+  title: Segmented sleep in a nonelectric, small-scale agricultural society in Madagascar
+  venue: American Journal of Human Biology
+  doi: 10.1002/ajhb.22979
+  kind: field study with an added light test
+  access: abstract
+  finding: Villagers without electricity slept about 6.5 hours a night with frequent waking. Giving them portable lights did not measurably change when they slept.
+  sample: 21 people, 292 days of recording.
+  limits: Only the abstract was read. Small sample, noisy and crowded setting.
+  past: A farming village, so it is not a model of foragers.
+  use: Evidence against both longer and better sleep without electricity.
+- id: samson2025
+  section: topic
+  critique: true
+  authors: [Samson, McKinnon]
+  year: 2025
+  title: "Are humans facing a sleep epidemic or enlightenment? Large-scale, industrial societies exhibit long, efficient sleep yet weak circadian function"
+  venue: Proceedings of the Royal Society B
+  doi: 10.1098/rspb.2024.2319
+  kind: comparative analysis of published studies
+  access: sections
+  finding: Industrial societies had the longest and most efficient sleep, while non-industrial societies had stronger daily rhythms.
+  sample: 54 population-level sleep studies, and rhythm data from 866 people.
+  limits: Only three forager groups were in the sleep-duration analysis, and season and temperature were often missing.
+  past: Living groups are used as a comparison, not as ancestors.
+  use: Splits the claim in two. Shorter modern sleep is contradicted, and weaker rhythms are supported.
+
+# ---------------------------------------------------------------- topic: physical inactivity
+- id: raichlen2017
+  section: topic
+  authors: [Raichlen, Pontzer, Harris]
+  et_al: true
+  year: 2017
+  title: Physical activity patterns and biomarkers of cardiovascular disease risk in hunter-gatherers
+  venue: American Journal of Human Biology
+  doi: 10.1002/ajhb.22919
+  kind: field study
+  access: abstract
+  finding: Hadza adults averaged about 135 minutes a day of moderate or vigorous activity, over 14 times the level in large US studies, and had few risk factors for heart disease.
+  sample: 46 people for activity, 198 for blood pressure, 23 for blood markers.
+  limits: Only the abstract was read. Diet, body size and infections also differ from the US, so activity alone cannot be credited.
+  past: One living group. It shows what is possible, not what all ancestors did.
+  use: Shows a large difference in activity between ways of life.
+- id: kaplan2017
+  section: topic
+  authors: [Kaplan, Thompson, Trumble]
+  et_al: true
+  year: 2017
+  title: "Coronary atherosclerosis in indigenous South American Tsimane: a cross-sectional cohort study"
+  venue: The Lancet
+  doi: 10.1016/S0140-6736(17)30752-3
+  kind: cross-sectional study with CT scans
+  access: sections
+  finding: 85% of Tsimane adults aged 40 or older had no measurable calcium in their heart arteries, the lowest level of coronary disease reported at the time.
+  sample: 705 Tsimane adults, compared with published US data.
+  limits: Cross-sectional. The authors say the separate effects of diet, activity, weight and smoking are still unknown.
+  past: The Tsimane also farm, fish and hunt with guns, so they are not a model of ancient foragers.
+  use: Consistent with the claim, but cannot isolate inactivity as the cause.
+- id: ekelund2019
+  section: topic
+  authors: [Ekelund, Tarp, Steene-Johannessen]
+  et_al: true
+  year: 2019
+  title: "Dose-response associations between accelerometry measured physical activity and sedentary time and all cause mortality: systematic review and harmonised meta-analysis"
+  venue: BMJ
+  doi: 10.1136/bmj.l4570
+  kind: meta-analysis of cohort studies
+  access: sections
+  finding: The most active quarter of participants had about a quarter of the death rate of the least active quarter (hazard ratio 0.27) over a median of 5.8 years.
+  sample: 36,383 adults, average age 63, in eight studies with activity monitors.
+  limits: Observational with short follow-up, so people who were already ill may have been less active.
+  past: Says nothing about the past.
+  use: A strong association in modern populations.
+- id: kankaanpaa2025
+  section: topic
+  critique: true
+  authors: [Kankaanpää, Tolvanen, Joensuu]
+  et_al: true
+  year: 2025
+  title: "The associations of long-term physical activity in adulthood with later biological ageing and all-cause mortality – a prospective twin study"
+  venue: European Journal of Epidemiology
+  doi: 10.1007/s10654-024-01200-x
+  kind: twin cohort study
+  access: sections
+  finding: After accounting for other habits, active groups had at most a 7% lower risk of death, and the link weakened further within twin pairs. The authors say much of the usual association may come from shared genes and from illness reducing activity.
+  sample: 22,750 Finnish twins followed to 2020.
+  limits: Leisure activity was self-reported at three time points, and work activity was not the focus. Moderately active identical twins still did better than inactive ones in one analysis.
+  past: Says nothing about the past.
+  use: The strongest challenge to reading the mortality data as pure cause and effect.
+- id: pontzer2012
+  section: topic
+  critique: true
+  authors: [Pontzer, Raichlen, Wood]
+  et_al: true
+  year: 2012
+  title: Hunter-Gatherer Energetics and Human Obesity
+  venue: PLoS ONE
+  doi: 10.1371/journal.pone.0040503
+  kind: field study of energy use
+  access: sections
+  finding: Hadza adults were more active than Westerners but used about the same total energy a day once body size was taken into account.
+  sample: Hadza foragers compared with Western and farming groups.
+  limits: One forager population and modest numbers.
+  past: The authors state that no living population is a perfect model of the past.
+  use: Challenges the popular idea that inactivity explains obesity by lowering energy use. It does not challenge other health effects.
+- id: raichlen2020
+  section: topic
+  authors: [Raichlen, Pontzer, Zderic]
+  et_al: true
+  year: 2020
+  title: Sitting, squatting, and the evolutionary biology of human inactivity
+  venue: Proceedings of the National Academy of Sciences
+  doi: 10.1073/pnas.1911868117
+  kind: field study with muscle measurements
+  access: abstract
+  finding: Hadza adults rested almost 10 hours a day, similar to industrial populations, but often in postures such as squatting that use more leg muscle than sitting in a chair.
+  sample: Hadza adults wearing thigh monitors, plus muscle recordings.
+  limits: Only the abstract was read. It did not measure whether resting posture changes health.
+  past: One living group used to form a hypothesis.
+  use: Shows that rest itself is not new, which narrows the mismatch claim.
+
+# ---------------------------------------------------------------- topic: loneliness
+- id: cacioppo2014
+  section: topic
+  authors: [Cacioppo, Cacioppo, Boomsma]
+  year: 2014
+  title: Evolutionary mechanisms for loneliness
+  venue: Cognition & Emotion
+  doi: 10.1080/02699931.2013.837379
+  kind: theoretical review
+  access: sections
+  finding: Proposes that loneliness works like a warning signal that pushes people to repair social ties, and reviews twin studies showing that differences in loneliness are partly heritable.
+  sample: Review, including Dutch twin studies with thousands of pairs.
+  limits: Heritability shows variation has a genetic part. It does not show that loneliness was favoured by selection.
+  past: States that early humans survived by banding together. This is a general inference.
+  use: The main evolutionary account of loneliness. It is about connection, not specifically about kin.
+- id: hill2011
+  section: topic
+  critique: true
+  authors: [Hill, Walker, Božičević]
+  et_al: true
+  year: 2011
+  title: Co-Residence Patterns in Hunter-Gatherer Societies Show Unique Human Social Structure
+  venue: Science
+  doi: 10.1126/science.1199071
+  kind: cross-cultural analysis
+  access: abstract
+  finding: In present-day foraging bands, adult brothers and sisters often live together, yet most members of a band are not close genetic relatives.
+  sample: 32 societies, 5,067 people, average band of about 28 adults.
+  limits: Only the abstract was read. The records come from recent groups affected by their neighbours.
+  past: The best broad comparison available, but still a comparison of living and recent peoples.
+  use: Undercuts the idea that people evolved to live only among close family.
+- id: surkalim2022
+  section: topic
+  critique: true
+  authors: [Surkalim, Luo, Eres]
+  et_al: true
+  year: 2022
+  title: "The prevalence of loneliness across 113 countries: systematic review and meta-analysis"
+  venue: BMJ
+  doi: 10.1136/bmj-2021-067068
+  kind: systematic review and meta-analysis
+  access: sections
+  finding: Frequent loneliness varied widely between countries and was lowest in northern Europe. The authors found too little evidence to say whether loneliness has been rising worldwide.
+  sample: 57 studies covering 113 countries or territories.
+  limits: Little adult data outside Europe, and studies used different questions.
+  past: Says nothing about the past.
+  use: Challenges the idea of a clear modern loneliness epidemic.
+- id: barreto2021
+  section: topic
+  authors: [Barreto, Victor, Hammond]
+  et_al: true
+  year: 2021
+  title: "Loneliness around the world: Age, gender, and cultural differences in loneliness"
+  venue: Personality and Individual Differences
+  doi: 10.1016/j.paid.2020.110066
+  kind: international online survey
+  access: sections
+  finding: Reported loneliness was somewhat higher in more individualistic cultures and higher among younger people than older people.
+  sample: 46,054 volunteers who answered a BBC survey.
+  limits: People chose to take part after hearing about it in the media, so the sample does not represent whole countries.
+  past: Says nothing about the past.
+  use: Weak support for a role of social organisation.
+- id: buecker2021
+  section: topic
+  authors: [Buecker, Mund, Chwastek]
+  et_al: true
+  year: 2021
+  title: "Is loneliness in emerging adults increasing over time? A preregistered cross-temporal meta-analysis and systematic review"
+  venue: Psychological Bulletin
+  doi: 10.1037/bul0000332
+  kind: preregistered meta-analysis over time
+  access: sections
+  finding: Average loneliness among young adults rose by about half a standard deviation between 1976 and 2019. The authors still consider the phrase loneliness epidemic exaggerated.
+  sample: 124,855 young adults in 345 studies.
+  limits: Compares different samples across years and cannot say what caused the rise. The accepted manuscript was read, not the journal version.
+  past: Covers about four decades only.
+  use: Evidence of a recent change in one age group, without a cause.
+- id: holtlunstad2015
+  section: topic
+  authors: [Holt-Lunstad, Smith, Baker]
+  et_al: true
+  year: 2015
+  title: "Loneliness and Social Isolation as Risk Factors for Mortality: A Meta-Analytic Review"
+  venue: Perspectives on Psychological Science
+  doi: 10.1177/1745691614568352
+  kind: meta-analysis
+  access: abstract
+  finding: Loneliness, social isolation and living alone were each linked to roughly 26 to 32 percent higher odds of dying during follow-up.
+  sample: Studies published from 1980 to early 2014.
+  limits: Only the abstract was read. Observational, and earlier poor health influenced the results.
+  past: Says nothing about the past.
+  use: Shows that social disconnection matters today. It does not test distance from family.
+
+# ---------------------------------------------------------------- topic: social comparison
+- id: mccomb2023
+  section: topic
+  authors: [McComb, Vanman, Tobin]
+  year: 2023
+  title: "A Meta-Analysis of the Effects of Social Media Exposure to Upward Comparison Targets on Self-Evaluations and Emotions"
+  venue: Media Psychology
+  doi: 10.1080/15213269.2023.2180647
+  kind: meta-analysis of experiments
+  access: abstract
+  finding: Seeing people who seem better off on social media lowered self-ratings and mood by a small amount on average (g = -0.24).
+  sample: 48 articles, 7,679 participants.
+  limits: Only the abstract was read. Most effects are measured right after brief exposure, as is typical of such experiments, so lasting harm is not shown.
+  past: Says nothing about the past.
+  use: The best causal evidence that upward comparison online can hurt in the moment.
+- id: allcott2020
+  section: topic
+  authors: [Allcott, Braghieri, Eichmeyer]
+  et_al: true
+  year: 2020
+  title: The Welfare Effects of Social Media
+  venue: American Economic Review
+  doi: 10.1257/aer.20190658
+  kind: randomized field experiment
+  access: sections
+  finding: Paying people to leave Facebook for four weeks raised their reported well-being by about 0.09 standard deviations.
+  sample: US Facebook users before the 2018 election, about 1,660 in the main analysis.
+  limits: Participants knew what they were giving up. The study does not isolate social comparison from news, politics or time use. The authors' working paper was read.
+  past: Says nothing about the past.
+  use: A real but small causal effect of one platform.
+- id: ferguson2025
+  section: topic
+  critique: true
+  authors: [Ferguson]
+  year: 2025
+  title: "Do social media experiments prove a link with mental health: A methodological and meta-analytic review"
+  venue: Psychology of Popular Media
+  doi: 10.1037/ppm0000541
+  kind: meta-analysis of experiments
+  access: abstract
+  finding: Across experiments that asked people to cut down on social media, the average effect on well-being was not statistically different from zero, and results varied a lot.
+  sample: Social media reduction experiments. The abstract gives no totals.
+  limits: Only the abstract was read. An erratum corrected minor data errors without changing the conclusion.
+  past: Says nothing about the past.
+  use: Direct challenge to a general harm from social media.
+- id: orben2019
+  section: topic
+  critique: true
+  authors: [Orben, Przybylski]
+  year: 2019
+  title: The association between adolescent well-being and digital technology use
+  venue: Nature Human Behaviour
+  doi: 10.1038/s41562-018-0506-1
+  kind: analysis of large surveys
+  access: abstract
+  finding: Digital technology use explained at most 0.4% of the differences in well-being between adolescents.
+  sample: 355,358 adolescents in three data sets.
+  limits: Only the abstract was read. Correlational, and covers all technology use, not social comparison.
+  past: Says nothing about the past.
+  use: Suggests that average effects are small.
+- id: fedurek2023
+  section: topic
+  critique: true
+  authors: [Fedurek, Lehmann, Lacroix]
+  et_al: true
+  year: 2023
+  title: Status does not predict stress among Hadza hunter-gatherer men
+  venue: Scientific Reports
+  doi: 10.1038/s41598-023-28119-9
+  kind: field study
+  access: sections
+  finding: Hadza men's hunting reputation and popularity were not related to a long-term stress hormone measured in hair.
+  sample: About 60 men in eight camps.
+  limits: Small sample, men only, and hair cortisol is an imperfect sign of stress.
+  past: One egalitarian group. Other foraging societies differ.
+  use: Shows that status differences do not always go with stress in a small-scale society.
+- id: alami2020
+  section: topic
+  authors: [Alami, von Rueden, Seabright]
+  et_al: true
+  year: 2020
+  title: Mother's social status is associated with child health in a horticulturalist population
+  venue: Proceedings of the Royal Society B
+  doi: 10.1098/rspb.2019.2783
+  kind: field study
+  access: abstract
+  finding: In an Amazonian farming and foraging community, children of politically influential mothers grew better and were ill less often.
+  sample: One community of Amazonian horticulturalists.
+  limits: Only the abstract was read. Correlational and from one community.
+  past: Consistent with status mattering for survival in small communities, but this is a living farming group.
+  use: Some support for the idea that caring about status could have been useful.
+
+# ---------------------------------------------------------------- topic: chronic stress
+- id: kivimaki2012
+  section: topic
+  authors: [Kivimäki, Nyberg, Batty]
+  et_al: true
+  year: 2012
+  title: "Job strain as a risk factor for coronary heart disease: a collaborative meta-analysis of individual participant data"
+  venue: The Lancet
+  doi: 10.1016/S0140-6736(12)60994-5
+  kind: meta-analysis of cohort studies
+  access: sections
+  finding: Workers reporting job strain had a 23% higher rate of first coronary events. If causal, job strain would account for about 3.4% of cases.
+  sample: 197,473 workers in 13 European cohorts.
+  limits: Observational, with strain measured once by questionnaire.
+  past: Says nothing about the past.
+  use: Shows a modest link between one modern stressor and disease.
+- id: campos2021
+  section: topic
+  critique: true
+  authors: [Campos, Archie, Gesquiere]
+  et_al: true
+  year: 2021
+  title: Glucocorticoid exposure predicts survival in female baboons
+  venue: Science Advances
+  doi: 10.1126/sciadv.abf6759
+  kind: long-term study of wild animals
+  access: sections
+  finding: Wild female baboons with persistently high stress hormones died earlier. The modelled gap between the extremes was about 5.4 years.
+  sample: 242 females and 14,173 hormone samples.
+  limits: Observational. High hormones may reflect hard conditions instead of causing death.
+  past: Baboons are not human ancestors, but they live in natural conditions.
+  use: Suggests that long-lasting stress and its costs also occur outside modern life.
+- id: boonstra2013
+  section: topic
+  critique: true
+  authors: [Boonstra]
+  year: 2013
+  title: "Reality as the leading cause of stress: rethinking the impact of chronic stress in nature"
+  venue: Functional Ecology
+  doi: 10.1111/1365-2435.12008
+  kind: theoretical review
+  access: abstract
+  finding: Argues that some wild species do face chronic stress, for example when predators stay common, and that their long-lasting responses can be adaptive.
+  sample: Review of wild mammals, including hares, squirrels, voles and elk.
+  limits: Only the abstract was read. The argument is about animals, not people.
+  past: Challenges the assumption that natural stress is always brief.
+  use: Challenges the first step of the claim.
+- id: sapolsky2005
+  section: topic
+  authors: [Sapolsky]
+  year: 2005
+  title: The Influence of Social Hierarchy on Primate Health
+  venue: Science
+  doi: 10.1126/science.1106477
+  kind: narrative review
+  access: abstract
+  finding: Social rank can affect stress physiology and health in primates, but which ranks are most stressed depends on the species and its social organisation.
+  sample: Review of primate studies.
+  limits: Only the abstract was read. Not systematic.
+  past: Suggests that social stress is much older than modern society.
+  use: Supports a link from social stress to health, while showing that such stress is not uniquely modern.
+- id: bethancourt2021
+  section: topic
+  authors: [Bethancourt, Ulrich, Almeida]
+  et_al: true
+  year: 2021
+  title: "Household Food Insecurity, Hair Cortisol, and Adiposity Among Tsimane' Hunter-Forager-Horticulturalists in Bolivia"
+  venue: Obesity
+  doi: 10.1002/oby.23137
+  kind: field study
+  access: abstract
+  finding: Food insecurity was common enough to study in a remote small-scale population, and its links to body fat and to a long-term stress hormone differed between children, men and women.
+  sample: 171 men, 164 women and 167 children.
+  limits: Only the abstract was read. Cross-sectional.
+  past: A living population that is increasingly connected to markets.
+  use: Shows that long-running worries such as food shortage are not limited to industrial life.
+
+# ---------------------------------------------------------------- topic: snakes and cars
+- id: ohman2001
+  section: topic
+  authors: [Öhman, Mineka]
+  year: 2001
+  title: "Fears, phobias, and preparedness: Toward an evolved module of fear and fear learning"
+  venue: Psychological Review
+  doi: 10.1037/0033-295X.108.3.483
+  kind: theoretical review
+  access: abstract
+  finding: Proposes a fear system that reacts more readily to dangers from our evolutionary past, using conditioning studies in humans and monkeys.
+  sample: Narrative review.
+  limits: Only the abstract was read. Later reviews dispute the conditioning evidence (see ahs2018).
+  past: Infers past threats from present responses.
+  use: The classic statement of the claim.
+- id: ahs2018
+  section: topic
+  critique: true
+  authors: [Åhs, Rosén, Kastrati]
+  et_al: true
+  year: 2018
+  title: "Biological preparedness and resistance to extinction of skin conductance responses conditioned to fear relevant animal pictures: A systematic review"
+  venue: Neuroscience & Biobehavioral Reviews
+  doi: 10.1016/j.neubiorev.2018.10.017
+  kind: systematic review
+  access: abstract
+  finding: Learned fear of snake and spider pictures lasted longer than fear of neutral pictures in only 10 of 32 experiments.
+  sample: 32 experiments, 1,887 participants.
+  limits: Only the abstract was read. Counting significant results ignores effect size, and pictures are weak stand-ins for real snakes.
+  past: Says nothing direct about the past.
+  use: The strongest challenge to the claim, because it tests the prediction the theory is known for.
+- id: blanchette2006
+  section: topic
+  critique: true
+  authors: [Blanchette]
+  year: 2006
+  title: "Snakes, spiders, guns, and syringes: How specific are evolutionary constraints on the detection of threatening stimuli?"
+  venue: Quarterly Journal of Experimental Psychology
+  doi: 10.1080/02724980543000204
+  kind: laboratory experiments
+  access: abstract
+  finding: People spotted modern threats such as guns and syringes as quickly as snakes and spiders, and sometimes faster.
+  sample: Three experiments. The abstract gives no sample size.
+  limits: Only the abstract was read. Measures fast detection, not fear.
+  past: Says nothing about the past.
+  use: Shows that learning can explain fast threat detection.
+- id: lipp2004
+  section: topic
+  critique: true
+  authors: [Lipp, Derakshan, Waters]
+  et_al: true
+  year: 2004
+  title: "Snakes and Cats in the Flower Bed: Fast Detection Is Not Specific to Pictures of Fear-Relevant Animals"
+  venue: Emotion
+  doi: 10.1037/1528-3542.4.3.233
+  kind: laboratory experiments
+  access: abstract
+  finding: Harmless animals were found among flowers and mushrooms as quickly as snakes and spiders.
+  sample: Two experiments. The abstract gives no sample size.
+  limits: Only the abstract was read. A picture search task may miss other parts of fear.
+  past: Says nothing about the past.
+  use: Suggests that some snake effects are really animal effects.
+- id: lobue2010
+  section: topic
+  authors: [LoBue, DeLoache]
+  year: 2010
+  title: Superior detection of threat-relevant stimuli in infancy
+  venue: Developmental Science
+  doi: 10.1111/j.1467-7687.2009.00872.x
+  kind: laboratory experiments
+  access: abstract
+  finding: Infants aged 8 to 14 months turned to look at snakes faster than at flowers.
+  sample: Two experiments with infants. The abstract gives no sample size.
+  limits: Only the abstract was read. Flowers are a weak comparison, because snakes are animals and have an unusual shape.
+  past: Says nothing direct about the past.
+  use: Early attention is hard to explain by long experience, although it is not the same as fear.
+- id: hoehl2017
+  section: topic
+  authors: [Hoehl, Hellmer, Johansson]
+  et_al: true
+  year: 2017
+  title: "Itsy Bitsy Spider…: Infants React with Increased Arousal to Spiders and Snakes"
+  venue: Frontiers in Psychology
+  doi: 10.3389/fpsyg.2017.01710
+  kind: laboratory experiment
+  access: sections
+  finding: Six-month-old infants' pupils widened more for spiders than flowers and more for snakes than fish.
+  sample: Six-month-old infants in two small studies.
+  limits: Wider pupils show arousal, not fear. No modern dangers were tested.
+  past: The authors read it as evolved preparedness. That is an inference.
+  use: Supports an early readiness to respond to snakes.
+- id: headland2011
+  section: topic
+  authors: [Headland, Greene]
+  year: 2011
+  title: Hunter-gatherers and other primates as prey, predators, and competitors of snakes
+  venue: Proceedings of the National Academy of Sciences
+  doi: 10.1073/pnas.1115116108
+  kind: ethnographic report and review
+  access: abstract
+  finding: Among the Agta of the Philippines, 26% of adult men had survived a python attack, and six deadly attacks were recorded between 1934 and 1973. Many primates also fight, avoid or eat snakes.
+  sample: 120 Agta, observed while they lived as hunter-gatherers, plus natural history records.
+  limits: Only the abstract was read. One forest population with very large snakes.
+  past: One recent group, supported by evidence across primates that contact with snakes is ancient.
+  use: Good evidence that snakes were a real danger for people like our ancestors.
+- id: who-road
+  section: topic
+  authors: [World Health Organization]
+  year: 2026
+  title: Road traffic injuries (fact sheet)
+  venue: World Health Organization
+  url: https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries
+  kind: public health fact sheet
+  access: webpage
+  accessed: "2026-12-25"
+  finding: About 1.16 million people die each year in road traffic crashes.
+  sample: Global estimate.
+  limits: An estimate that covers all road users and vehicles, not cars alone. The year given here is the year the page was read.
+  past: Says nothing about the past.
+  use: Shows how large the modern danger is.
+- id: who-snake
+  section: topic
+  authors: [World Health Organization]
+  year: 2026
+  title: Snakebite envenoming (fact sheet)
+  venue: World Health Organization
+  url: https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming
+  kind: public health fact sheet
+  access: webpage
+  accessed: "2026-12-25"
+  finding: An estimated 81,410 to 137,880 people die each year from snakebites.
+  sample: Global estimate.
+  limits: Reporting is weak in many affected regions. The year given here is the year the page was read.
+  past: Says nothing about the past.
+  use: Snakes are still a serious danger in many places, so fear of them is not only a leftover.
+
+# ---------------------------------------------------------------- topic: attention
+- id: stothart2015
+  section: topic
+  authors: [Stothart, Mitchum, Yehnert]
+  year: 2015
+  title: The attentional cost of receiving a cell phone notification
+  venue: "Journal of Experimental Psychology: Human Perception and Performance"
+  doi: 10.1037/xhp0000100
+  kind: laboratory experiment
+  access: abstract
+  finding: Phone notifications hurt performance on a demanding attention task even when people did not touch the phone.
+  sample: Laboratory participants. The abstract gives no sample size.
+  limits: Only the abstract was read. One short task, so it does not show a lasting loss of concentration.
+  past: Says nothing about the past.
+  use: Direct evidence for a short-term effect.
+- id: castelo2025
+  section: topic
+  authors: [Castelo, Kushlev, Ward]
+  et_al: true
+  year: 2025
+  title: Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being
+  venue: PNAS Nexus
+  doi: 10.1093/pnasnexus/pgaf017
+  kind: randomized controlled trial
+  access: sections
+  finding: Blocking mobile internet for two weeks improved a computer measure of sustained attention and reported well-being.
+  sample: 467 smartphone users. About a quarter kept the block on for at least 10 of 14 days.
+  limits: Participants knew the purpose, many dropped out or did not comply, and calls and texts still worked. It did not test notifications alone.
+  past: Says nothing about the past.
+  use: Causal evidence that constant internet access can affect attention.
+- id: parry2022
+  section: topic
+  critique: true
+  authors: [Parry]
+  year: 2022
+  title: Does the mere presence of a smartphone impact cognitive performance? A meta-analysis of the “brain drain effect”
+  venue: PsyArXiv (preprint)
+  doi: 10.31234/osf.io/tnyda
+  kind: meta-analysis, preprint
+  access: abstract
+  finding: Having a phone nearby had a small negative effect on working memory and no clear effect on the other abilities tested.
+  sample: 56 effects, 7,093 participants.
+  limits: Only the abstract of the preprint was read. A journal version appeared in Media Psychology in 2023. The studies were mostly small and varied. It is about phone presence, not notifications.
+  past: Says nothing about the past.
+  use: Challenges broad claims that phones drain the mind.
+- id: linnell2013
+  section: topic
+  critique: true
+  authors: [Linnell, Caparos, de Fockert]
+  et_al: true
+  year: 2013
+  title: Urbanization decreases attentional engagement
+  venue: "Journal of Experimental Psychology: Human Perception and Performance"
+  doi: 10.1037/a0031139
+  kind: cross-cultural experiments
+  access: abstract
+  finding: Himba people living traditionally focused more narrowly on a task than Himba who had moved to town. With more engaging tasks, the town group focused just as well.
+  sample: Traditional and urban Himba in Namibia, and British adults. The abstract gives no sample size.
+  limits: Only the abstract was read. People who move to town may differ beforehand, and phones were not studied.
+  past: The Himba are present-day herders, not a model of ancient foragers.
+  use: Suggests that attention adjusts to surroundings within a lifetime, which is a rival to a fixed evolved weakness.
+
+# ---------------------------------------------------------------- topic: myopia
+- id: he2015
+  section: topic
+  authors: [He, Xiang, Zeng]
+  et_al: true
+  year: 2015
+  title: "Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial"
+  venue: JAMA
+  doi: 10.1001/jama.2015.10803
+  kind: cluster randomized trial
+  access: abstract
+  finding: Adding 40 minutes of outdoor activity to each school day lowered new cases of short-sightedness over three years from 39.5% to 30.4%.
+  sample: 1,903 first-grade children in 12 schools in Guangzhou.
+  limits: Only the abstract was read. One city, and outdoor time changes light, viewing distance and near work together.
+  past: Says nothing about the past.
+  use: Experimental evidence that time outdoors matters.
+- id: xiong2017
+  section: topic
+  authors: [Xiong, Sankaridurg, Naduvilath]
+  et_al: true
+  year: 2017
+  title: "Time spent in outdoor activities in relation to myopia prevention and control: a meta-analysis and systematic review"
+  venue: Acta Ophthalmologica
+  doi: 10.1111/aos.13403
+  kind: systematic review and meta-analysis
+  access: sections
+  finding: More outdoor time lowered the risk of becoming short-sighted in trials (risk ratio 0.54) and cohort studies, but did not slow change in children who already were.
+  sample: 25 studies in the pooled analysis, nearly all in children.
+  limits: Results varied between studies, and outdoor time was often reported by families.
+  past: Says nothing about the past.
+  use: Shows that the trial result is not a one-off.
+- id: mountjoy2018
+  section: topic
+  critique: true
+  authors: [Mountjoy, Davies, Plotnikov]
+  et_al: true
+  year: 2018
+  title: "Education and myopia: assessing the direction of causality by mendelian randomisation"
+  venue: BMJ
+  doi: 10.1136/bmj.k2022
+  kind: genetic study of cause and effect
+  access: sections
+  finding: Genetic evidence suggests that more years of education cause more short-sightedness, and not the other way round.
+  sample: 67,798 adults in UK Biobank.
+  limits: Cannot say which part of education matters. The authors note that less time outdoors is one possible route.
+  past: Says nothing about the past.
+  use: Supports a partly different explanation, schooling and near work, which may overlap with time indoors.
+- id: jimenez2004
+  section: topic
+  authors: [Jiménez, Bermúdez, Rubiño]
+  et_al: true
+  year: 2004
+  title: Prevalence of myopia in an adult population of two different ethnic groups in the Ecuadorian Amazon
+  venue: Japanese Journal of Ophthalmology
+  doi: 10.1007/s10384-003-0041-z
+  kind: cross-sectional eye survey
+  access: abstract
+  finding: About 5% of adults were short-sighted in both an Indigenous group and a settler group in the Ecuadorian Amazon. Both groups had little or no schooling.
+  sample: 507 Naporuna and 776 settlers, aged 18 to 45.
+  limits: Only the abstract was read. Low schooling and outdoor life go together here, so they cannot be separated.
+  past: Shows low rates in living people with little schooling. Eyes from the past cannot be measured.
+  use: Indirect evidence that high rates are not inevitable.
+
+# ---------------------------------------------------------------- topic: allergy
+- id: stein2016
+  section: topic
+  authors: [Stein, Hrusch, Gozdz]
+  et_al: true
+  year: 2016
+  title: Innate Immunity and Asthma Risk in Amish and Hutterite Farm Children
+  venue: New England Journal of Medicine
+  doi: 10.1056/NEJMoa1508749
+  kind: comparison of two communities with a mouse experiment
+  access: sections
+  finding: Amish children, whose families farm traditionally, had about four times less asthma than Hutterite children, whose farms are industrial, despite similar ancestry. Dust from Amish homes protected mice from allergic asthma.
+  sample: 60 children, pooled house dust, and mice.
+  limits: Small, a single time point, and no children under 6. Mice are not people.
+  past: Both groups are modern farmers. Neither represents foragers.
+  use: Combines a natural comparison with a tested mechanism.
+- id: bloomfield2016
+  section: topic
+  critique: true
+  authors: [Bloomfield, Rook, Scott]
+  et_al: true
+  year: 2016
+  title: "Time to abandon the hygiene hypothesis: new perspectives on allergic disease, the human microbiome, infectious disease prevention and the role of targeted hygiene"
+  venue: Perspectives in Public Health
+  doi: 10.1177/1757913916650225
+  kind: expert consensus review
+  access: sections
+  finding: The authors accept that contact with microbes helps regulate immunity, but find no good evidence that household cleanliness causes allergies. They call the term hygiene hypothesis misleading and dangerous.
+  sample: Views of six experts plus a literature review.
+  limits: Expert opinion. One author developed the rival old friends idea.
+  past: General statements about microbes humans have long lived with.
+  use: Corrects the popular version of the claim.
+- id: arrais2022
+  section: topic
+  critique: true
+  authors: [Arrais, Maricoto, Nwaru]
+  et_al: true
+  year: 2022
+  title: "Helminth infections and allergic diseases: Systematic review and meta-analysis of the global literature"
+  venue: Journal of Allergy and Clinical Immunology
+  doi: 10.1016/j.jaci.2021.12.777
+  kind: systematic review and meta-analysis
+  access: abstract
+  finding: Infection with parasitic worms was not linked overall to fewer allergic diseases. One roundworm was linked to more sensitive airways in children.
+  sample: 80 studies, 99,967 participants.
+  limits: Only the abstract was read. Observational studies of low to moderate strength.
+  past: Says nothing direct about the past.
+  use: Challenges the part of the claim that is about parasites.
+- id: croft2012
+  section: topic
+  critique: true
+  authors: [Croft, Bager, Kumar]
+  year: 2012
+  title: Helminth therapy (worms) for allergic rhinitis
+  venue: Cochrane Database of Systematic Reviews
+  doi: 10.1002/14651858.CD009238.pub2
+  kind: Cochrane systematic review
+  access: abstract
+  finding: In two trials, giving adults parasitic worms did not reduce hay fever symptoms and caused more stomach problems.
+  sample: 130 adults in two trials.
+  limits: Only the abstract was read. Adults with existing allergy were treated, while the claim is mostly about early life.
+  past: Says nothing about the past.
+  use: A direct experimental test that did not support the parasite version.

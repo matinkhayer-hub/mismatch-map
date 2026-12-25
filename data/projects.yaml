@@ -1,0 +1,32 @@
+# Existing evidence maps, claim checkers and open source projects reviewed on 2026-12-25.
+# License and last push come from the GitHub API on that day.
+- name: EviAtlas
+  url: https://github.com/ESHackathon/eviatlas
+  does: Shiny app that maps and charts the studies in a systematic map.
+  license: GPL-3.0
+  last_push: "2026-12-04"
+  lacks: Shows where studies exist, not how strong a claim is or what rival explanations say. Users bring their own data set.
+- name: MetaLab (metalab2 repository)
+  url: https://github.com/langcog/metalab2
+  does: Community-updated meta-analyses on early child development, with interactive charts.
+  license: MIT
+  last_push: "2021-09-28"
+  lacks: Built for researchers. Covers effect sizes only, with no plain-language claims and no question about evolution. Its README says development moved to langcog/metalab.
+- name: FReD (FORRT Replication Database)
+  url: https://github.com/forrtproject/fred
+  does: R package and explorer for searching replication results.
+  license: MIT (from the LICENSE.md file, since the GitHub API reports no standard license)
+  last_push: "2026-12-14"
+  lacks: Works study by study. It can say whether a finding replicated, not whether an evolutionary explanation of it is supported.
+- name: Argdown
+  url: https://github.com/argdown/argdown
+  does: Text format that turns arguments for and against into maps.
+  license: MIT
+  last_push: "2026-12-24"
+  lacks: A tool, not content. It has no sources, ratings or validation of evidence.
+- name: SciFact
+  url: https://github.com/allenai/scifact
+  does: Data set and models that label scientific claims as supported or refuted by abstracts.
+  license: Custom license file (the GitHub API reports no standard license)
+  last_push: "2023-10-15"
+  lacks: Aimed at machine learning. One label per claim hides which link in the reasoning is weak.
