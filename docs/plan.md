@@ -35,6 +35,7 @@ Psychology students, teachers, science writers and curious people without a rese
 | `mismatch_map/data.py` | Loads the files and checks them |
 | `mismatch_map/validate.py` | Runs the same checks from the command line |
 | `mismatch_map/render.py` | Turns the data into safe HTML |
+| `mismatch_map/style.css` | Colours, type and layout, for light and dark mode |
 | `mismatch_map/ratings.py` | Works out the published scores from the two passes and any corrections |
 | `mismatch_map/pages.py`, `app.py` | The Streamlit pages |
 | `scripts/` | Builds the generated documents and checks citations online |

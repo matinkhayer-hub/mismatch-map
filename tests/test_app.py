@@ -59,7 +59,7 @@ def test_guess_needs_all_answers_then_shows_ratings():
         radio.set_value(3)
     text = everything(app.button[0].click().run())
     same = sum(CLAIMS[0]["scores"][q]["score"] == 3 for q in QUESTIONS)
-    assert f"agree on {same} of 4" in text and "Your guess: 3" in text
+    assert f"agree on {same} of 4" in text and "you: 3" in text
 
     app.button[0].click().run()
     assert len(app.radio) == 4

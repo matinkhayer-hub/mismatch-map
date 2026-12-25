@@ -20,10 +20,9 @@ def html(text):
 
 
 def notice():
-    st.info(
-        "These ratings are AI-assisted judgments. No expert has reviewed them yet. "
-        "If you find a mistake, please challenge it: CONTRIBUTING.md explains how.",
-        icon=":material/info:",
+    html(
+        '<div class="mm-notice" role="note"><b>These ratings are AI-assisted judgments. No expert has reviewed them yet.</b> '
+        "Found a mistake? CONTRIBUTING.md explains how to challenge it.</div>"
     )
 
 
@@ -37,52 +36,55 @@ def not_advice():
 def explore():
     claims, _ = get_data()
     st.title("Is it really in our evolution?")
-    st.write(
-        "Popular books and videos often say that modern problems come from living in a world we did not evolve for. "
-        "This idea is called evolutionary mismatch. Some of these claims have good evidence and some are mostly good "
-        "stories. Pick a part of modern life to see which is which."
+    html(
+        '<p class="mm-lead">Popular books and videos often say that modern problems come from living in a world we did '
+        "not evolve for. This idea is called evolutionary mismatch. Some of these claims have good evidence and some are "
+        "mostly good stories. Pick a part of modern life to see which is which.</p>"
     )
     notice()
-    columns = st.columns(2)
-    for index, claim in enumerate(claims):
-        with columns[index % 2].container(border=True):
-            st.markdown(f"**{claim['question']}**")
-            st.caption(claim["topic"])
-            html(render.claim_link(claim, "See the evidence"))
+    st.header("Pick a part of modern life")
+    html(render.cards(claims))
+    st.header("What a good mismatch claim needs")
+    st.write("An evolutionary story like this has four steps. One weak step weakens the whole story, so we rate each step alone.")
+    html(render.steps())
     not_advice()
 
 
 def claim_page(claim, sources):
     html('<a href="./" target="_self">All topics</a>')
     st.title(claim["question"])
-    html(f'<div class="mm-quote"><b>What people often say</b><br>{render.escape(claim["popular_version"])}</div>')
-    html(f'<div class="mm-item"><b>The claim we rated</b><br>{render.escape(claim["claim"])}</div>')
-    html(f'<div class="mm-item"><b>In short</b><br>{render.escape(claim["bottom_line"])}</div>')
+    html(
+        '<div class="mm-open">'
+        f'<div class="mm-said"><b>What people often say</b><p>{render.escape(claim["popular_version"])}</p></div>'
+        f'<div><b>The claim we rated</b><p>{render.escape(claim["claim"])}</p></div>'
+        f'<div class="mm-short"><b>In short</b><p>{render.escape(claim["bottom_line"])}</p></div></div>'
+    )
     notice()
 
-    st.header("Four separate ratings")
+    st.header("How strong is each step?")
+    html(render.chain(claim["scores"]))
     st.caption("There is no total score, because a strong answer to one question can hide a weak answer to another.")
     html("".join(render.score_row(q, claim["scores"][q], sources) for q in QUESTIONS))
 
     st.header("Evidence")
-    left, right = st.columns(2, gap="large")
-    with left:
-        st.subheader("For the claim")
-        html(render.items(claim["evidence_for"], sources))
-    with right:
-        st.subheader("Against the claim")
-        html(render.items(claim["evidence_against"], sources))
+    html(
+        '<div class="mm-sides">'
+        + render.section("For the claim", claim["evidence_for"], sources)
+        + render.section("Against the claim", claim["evidence_against"], sources)
+        + "</div>"
+    )
 
     st.header("Competing explanations")
     html(render.items(claim["alternatives"], sources))
 
     st.header("Observed, inferred, or hypothesis?")
-    st.subheader("What was observed")
-    html(render.items(claim["observed"], sources))
-    st.subheader("What is inferred from it")
-    html(render.items(claim["inferred"], sources))
-    st.subheader("What is still a hypothesis")
-    html(render.items(claim["hypothesis"], sources))
+    html(
+        '<div class="mm-kinds">'
+        + render.section("What was observed", claim["observed"], sources)
+        + render.section("What is inferred from it", claim["inferred"], sources)
+        + render.section("What is still a hypothesis", claim["hypothesis"], sources)
+        + "</div>"
+    )
 
     st.header("What would count against this claim")
     st.markdown("\n".join(f"- {line}" for line in claim["would_count_against"]))
@@ -113,8 +115,11 @@ def guess_first():
     st.write("Read a claim, guess how strong the evidence is on each question, then compare with our ratings.")
     by_topic = {c["topic"]: c for c in claims}
     claim = by_topic[st.selectbox("Topic", list(by_topic))]
-    html(f'<div class="mm-quote"><b>What people often say</b><br>{render.escape(claim["popular_version"])}</div>')
-    html(f'<div class="mm-item"><b>The claim to rate</b><br>{render.escape(claim["claim"])}</div>')
+    html(
+        '<div class="mm-open">'
+        f'<div class="mm-said"><b>What people often say</b><p>{render.escape(claim["popular_version"])}</p></div>'
+        f'<div><b>The claim to rate</b><p>{render.escape(claim["claim"])}</p></div></div>'
+    )
 
     done_key = f"guess-{claim['id']}"
     if done_key not in st.session_state:
@@ -139,10 +144,11 @@ def guess_first():
 
     guesses = st.session_state[done_key]
     same = sum(guesses[q] == claim["scores"][q]["score"] for q in QUESTIONS)
-    st.success(f"You and the ratings agree on {same} of 4 questions.")
+    st.header(f"You and the ratings agree on {same} of 4 questions")
+    html(render.chain(claim["scores"], guesses))
     st.write(claim["bottom_line"])
     notice()
-    html("".join(render.score_row(q, claim["scores"][q], sources, guesses[q]) for q in QUESTIONS))
+    html("".join(render.score_row(q, claim["scores"][q], sources) for q in QUESTIONS))
     st.caption("A different guess is not automatically wrong. Check the reasons and the sources.")
 
     def reset():

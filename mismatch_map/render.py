@@ -1,30 +1,9 @@
 """Small HTML builders used by the Streamlit pages. All text from data files is escaped."""
 from html import escape
 
-from mismatch_map.data import ACCESS_LABELS, QUESTIONS, STATES, source_label, source_link
+from mismatch_map.data import ACCESS_LABELS, QUESTIONS, ROOT, STATES, source_label, source_link
 
-CSS = """
-<style>
-.mm-pips {display:inline-flex; gap:3px; vertical-align:middle; margin-right:.5rem}
-.mm-pip {width:18px; height:10px; border-radius:2px; border:1px solid #257de0; box-sizing:border-box}
-.mm-pip.on {background:#257de0}
-.mm-value {white-space:nowrap}
-.mm-state {font-size:.85rem; opacity:.8}
-.mm-score {padding:.75rem 0; border-top:1px solid rgba(128,128,128,.3)}
-.mm-score b {font-weight:600}
-.mm-score p {margin:.35rem 0 0}
-.mm-item {margin:0 0 .85rem}
-.mm-cite {font-size:.85rem; white-space:nowrap}
-.mm-quote {border-left:3px solid rgba(128,128,128,.5); padding:.1rem 0 .1rem .9rem; margin:.2rem 0 1rem}
-.mm-scroll {overflow-x:auto}
-.mm-table {border-collapse:collapse; width:100%; min-width:700px}
-.mm-table th, .mm-table td {text-align:left; padding:.6rem .5rem; vertical-align:top;
-  border-bottom:1px solid rgba(128,128,128,.3)}
-.mm-table thead th {font-weight:600; border-bottom-width:2px}
-.mm-table tbody th {font-weight:500; min-width:120px}
-.mm-table .mm-state {display:block; margin-top:.2rem}
-</style>
-"""
+CSS = f"<style>{(ROOT / 'mismatch_map' / 'style.css').read_text(encoding='utf-8')}</style>"
 
 
 def pips(score):
@@ -53,13 +32,44 @@ def items(entries, sources):
     return "".join(item(e, sources) for e in entries)
 
 
-def score_row(question, entry, sources, guess=None):
-    guessed = f'<br><span class="mm-state">Your guess: {guess} of 3</span>' if guess is not None else ""
+def section(title, entries, sources):
+    return f"<section><h3>{escape(title)}</h3>{items(entries, sources)}</section>"
+
+
+def chain(scores, guesses=None):
+    """The four steps side by side, so the weak link is easy to see. The numbers are always written out."""
+    steps = []
+    for key, question in QUESTIONS.items():
+        entry = scores[key]
+        boxes = "".join(f'<i{" class=on" if n < entry["score"] else ""}></i>' for n in range(3))
+        guess = f"<span>you: {guesses[key]}</span>" if guesses else ""
+        steps.append(
+            f'<li><div class="mm-stack" aria-hidden="true">{boxes}</div><b>{escape(question["short"])}</b>'
+            f'<span>{entry["score"]} of 3, {entry["state"]}</span>{guess}</li>'
+        )
+    return f'<ol class="mm-chain">{"".join(steps)}</ol>'
+
+
+def score_row(question, entry, sources):
     return (
-        f'<div class="mm-score"><b>{escape(QUESTIONS[question]["full"])}</b><br>'
-        f'{pips(entry["score"])} <span class="mm-state">{entry["state"]}: {escape(STATES[entry["state"]])}</span>{guessed}'
-        f'<p>{escape(entry["reason"])}{citations(entry.get("sources", []), sources)}</p></div>'
+        f'<div class="mm-score"><div>{pips(entry["score"])}<span class="mm-state">{entry["state"]}: '
+        f'{escape(STATES[entry["state"]])}</span></div><div><b>{escape(QUESTIONS[question]["full"])}</b>'
+        f'<p>{escape(entry["reason"])}{citations(entry.get("sources", []), sources)}</p></div></div>'
     )
+
+
+def steps():
+    parts = "".join(f"<li><b>{escape(q['short'])}</b>{escape(q['full'])}</li>" for q in QUESTIONS.values())
+    return f'<ol class="mm-steps">{parts}</ol>'
+
+
+def cards(claims):
+    parts = "".join(
+        f'<a href="./claim?id={escape(c["id"], quote=True)}" target="_self"><span>{escape(c["topic"])}</span>'
+        f'<strong>{escape(c["question"])}</strong></a>'
+        for c in claims
+    )
+    return f'<div class="mm-cards">{parts}</div>'
 
 
 def claim_link(claim, text):

@@ -1,0 +1,106 @@
+/* Colours come in pairs: light-dark(light, dark) follows the theme that Streamlit has chosen. */
+.stApp {
+  --ink: light-dark(#17211f, #e8eeec);
+  --soft: light-dark(#51605c, #a9b7b3);
+  --line: light-dark(#d3dbd8, #34423f);
+  --panel: light-dark(#eff4f2, #1a2423);
+  --page: light-dark(#ffffff, #111918);
+  --accent: light-dark(#0b6b5b, #5cc3ae);
+  --serif: "Source Serif", "Source Serif 4", Georgia, serif;
+  background: var(--page);
+  color: var(--ink);
+}
+[data-testid="stHeader"] {background: var(--page)}
+.stMainBlockContainer {max-width: 62rem; padding-top: 5.5rem}
+
+/* Type */
+.stApp h1, .stApp h2, .stApp h3 {font-family: var(--serif); color: var(--ink); text-wrap: balance}
+.stApp h1 {font-size: clamp(2.1rem, 5vw, 3.1rem); font-weight: 600; line-height: 1.12; letter-spacing: -.015em; max-width: 20em}
+.stApp h2 {font-size: 1.65rem; font-weight: 600; padding-top: 2.25rem}
+.stApp h3 {font-size: 1.15rem; font-weight: 600}
+.stApp [data-testid="stMarkdownContainer"] > p, .stApp [data-testid="stMarkdownContainer"] > ul {max-width: 44rem}
+.stApp [data-testid="stMarkdownContainer"] a {color: var(--accent); text-underline-offset: .18em}
+.stApp a:focus-visible {outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px}
+.stApp [data-testid="stCaptionContainer"] {color: var(--soft)}
+.stApp [data-testid="stCaptionContainer"] p {color: inherit; opacity: 1}
+.mm-item {margin: 0 0 1rem; max-width: 44rem}
+.mm-cite {font-size: .86rem; white-space: nowrap}
+
+/* The notice has to be seen on every page, so it keeps a full panel */
+.mm-notice {background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: .75rem 1rem;
+  font-size: .95rem; margin: .25rem 0 .5rem; text-wrap: pretty}
+
+/* Start page */
+.stApp .mm-lead {font-size: 1.15rem; line-height: 1.6; max-width: 40rem; margin: 0 0 1rem; text-wrap: pretty}
+.mm-steps {display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: .75rem 0 0; padding: 0; list-style: none}
+.stApp .mm-steps li {margin: 0; padding: .8rem 0 0; border-top: 3px solid var(--accent); font-size: .95rem; line-height: 1.45}
+.mm-steps b {display: block; font-family: var(--serif); font-size: 1.1rem; margin-bottom: .2rem}
+.mm-cards {display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem}
+.stApp .mm-cards a {display: flex; flex-direction: column; gap: .5rem; padding: 1.1rem 1.25rem 1.2rem; border-radius: 6px;
+  border: 1px solid var(--line); color: var(--ink) !important; text-decoration: none; transition: border-color .15s, background .15s}
+.stApp .mm-cards a:hover {border-color: var(--accent); background: var(--panel)}
+.mm-cards span {color: var(--soft); font-size: .9rem}
+.mm-cards strong {font-family: var(--serif); font-weight: 600; font-size: 1.3rem; line-height: 1.3; text-wrap: balance}
+
+/* Claim page: opening */
+.mm-open {display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 3rem; margin: .5rem 0 1rem}
+.mm-open p {margin: .3rem 0 0}
+.stApp .mm-said p {font-family: var(--serif); font-size: 1.25rem; line-height: 1.45}
+.mm-short {grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 1.1rem}
+.stApp .mm-short p {font-size: 1.15rem; line-height: 1.55; max-width: 46rem}
+
+/* The chain: four linked steps, each filled up to its score */
+.mm-chain {display: grid; grid-template-columns: repeat(4, 1fr); margin: 1rem 0 1.5rem; padding: 0; list-style: none}
+.stApp .mm-chain li {margin: 0; padding: 0; text-align: center; position: relative; line-height: 1.35}
+.mm-chain li + li::before {content: ""; position: absolute; top: 2.1rem; right: calc(50% + 2.6rem); left: calc(-50% + 2.6rem);
+  border-top: 2px solid var(--line)}
+.mm-stack {display: flex; flex-direction: column-reverse; gap: 3px; width: 4rem; height: 4.3rem; margin: 0 auto .6rem}
+.mm-stack i {flex: 1; border-radius: 3px; border: 1.5px dashed var(--soft); box-sizing: border-box}
+.mm-stack i.on {background: var(--accent); border: 0}
+.mm-chain b {display: block}
+.mm-chain span {display: block; color: var(--soft); font-size: .9rem}
+
+/* One score with its reason */
+.mm-score {display: grid; grid-template-columns: 11rem 1fr; gap: .4rem 2rem; padding: 1.1rem 0; border-top: 1px solid var(--line)}
+.mm-score p {margin: .3rem 0 0; max-width: 44rem}
+.mm-pips {display: inline-flex; gap: 3px; vertical-align: middle; margin-right: .5rem}
+.mm-pip {width: 18px; height: 10px; border-radius: 2px; border: 1px solid var(--soft); box-sizing: border-box}
+.mm-pip.on {background: var(--accent); border: 0}
+.mm-value {white-space: nowrap}
+.mm-state {display: block; color: var(--soft); font-size: .9rem; margin-top: .15rem}
+
+/* For and against; then the three kinds of statement, where a more broken line means less certain */
+.mm-sides {display: grid; grid-template-columns: 1fr 1fr; gap: 1rem}
+.mm-sides section {background: var(--panel); border-radius: 6px; padding: 1.1rem 1.35rem .5rem}
+.mm-kinds {display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem}
+.mm-kinds section {border-top: 3px solid var(--accent); padding-top: .9rem}
+.mm-kinds section:nth-child(2) {border-top-style: dashed}
+.mm-kinds section:nth-child(3) {border-top-style: dotted}
+.stApp .mm-sides h3, .stApp .mm-kinds h3 {padding: 0 0 .6rem}
+
+/* Comparison table */
+.mm-scroll {overflow-x: auto}
+.stApp .mm-table {border-collapse: collapse; width: 100%; min-width: 720px; border: 0}
+.stApp .mm-table th, .stApp .mm-table td {text-align: left; padding: .75rem .75rem .75rem 0; vertical-align: top; border: 0;
+  border-bottom: 1px solid var(--line)}
+.stApp .mm-table thead th {font-weight: 600; border-bottom: 2px solid var(--ink); vertical-align: bottom}
+.stApp .mm-table tr > :first-child {position: sticky; left: 0; background: var(--page); width: 30%; min-width: 9rem}
+.stApp .mm-table tbody th {font-weight: 500}
+.stApp .mm-table tbody tr:hover > * {background: var(--panel)}
+
+/* Streamlit's own widgets */
+.stApp [data-baseweb="select"] > div {background: var(--panel); border-color: var(--line)}
+.stApp [data-testid="stTopNavLink"][aria-current="page"] {background: var(--panel)}
+.stApp label[data-baseweb="radio"]:has(input:checked) > div:first-child {background: var(--accent)}
+.stApp .stButton button:hover, .stApp .stFormSubmitButton button:hover {border-color: var(--accent); color: var(--accent)}
+
+@media (max-width: 700px) {
+  .stMainBlockContainer {padding-top: 4rem}
+  .mm-steps, .mm-cards, .mm-open, .mm-sides, .mm-kinds, .mm-score {grid-template-columns: 1fr}
+  .mm-steps {gap: 1rem}
+  .mm-stack {width: 3rem}
+  .mm-chain li + li::before {right: calc(50% + 1.8rem); left: calc(-50% + 1.8rem)}
+  .mm-chain b, .mm-chain span {font-size: .82rem; overflow-wrap: anywhere; padding: 0 .15rem}
+  .stApp .mm-table tr > :first-child {width: auto; max-width: 9rem}
+}
+@media (prefers-reduced-motion: reduce) {.stApp .mm-cards a {transition: none}}
