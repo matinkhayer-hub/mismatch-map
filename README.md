@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.png">
+  <img src="docs/images/banner-light.png" alt="Mismatch Map: which claims about our evolution are well supported, and which are mostly speculation? An example claim, why snakes scare us more than cars, scores 2, 3, 1 and 0 of 3 on four questions.">
+</picture>
+
 # Mismatch Map
 
 **Is it really in our evolution?** Popular books and videos often say that a modern problem exists because we live in a
