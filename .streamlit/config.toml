@@ -1,0 +1,12 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+# Skip the first-run email question, so the app starts straight away.
+showEmailPrompt = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+primaryColor = "#257de0"

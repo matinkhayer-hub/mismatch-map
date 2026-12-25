@@ -1,0 +1,71 @@
+id: sleep-light
+topic: Sleep and artificial light
+order: 1
+question: Did electric light steal our sleep?
+popular_version: Before electric light, people went to bed at sunset and slept nine or ten hours. Screens and lamps broke our natural sleep.
+claim: Evening electric light makes people sleep later and less than humans did before electric light existed.
+bottom_line: Evening light really does push the body clock later. The idea that people without electric light sleep much longer does not hold up.
+observed:
+  - text: Adults in three societies without electric light slept about 5.7 to 7.1 hours and fell asleep about 3.3 hours after sunset on average.
+    sources: [yetish2015]
+  - text: In laboratory studies, evening light from a reading device or ordinary room lighting delayed the evening rise of melatonin.
+    sources: [chang2015, phillips2019]
+  - text: Across 54 population-level studies, industrial societies had the longest and most efficient sleep, while non-industrial societies had stronger daily rhythms.
+    sources: [samson2025]
+inferred:
+  - text: Electric light probably shifts modern sleep later, because experiments show the effect at normal indoor light levels.
+    sources: [phillips2019, wright2013]
+  - text: Ancestral sleep may have been similar in length to modern sleep, if people living without electricity today are a fair guide.
+    sources: [yetish2015, siegel-talk]
+hypothesis:
+  - text: Weaker daily rhythms, not shorter sleep, may be the real mismatch. This is a newer idea that needs direct tests.
+    sources: [samson2025]
+evidence_for:
+  - text: In two neighbouring Toba/Qom communities, people without electricity slept about 56 minutes longer in winter and fell asleep earlier. In summer the difference was about 43 minutes and less certain.
+    sources: [delaiglesia2015]
+  - text: After a week of camping with only natural light, eight adults had earlier body clocks that lined up with sunset and sunrise.
+    sources: [wright2013]
+  - text: Reading on a light-emitting device before bed made people take longer to fall asleep than reading a printed book.
+    sources: [chang2015]
+evidence_against:
+  - text: Hadza, San and Tsimane adults slept no longer than people in industrial societies, even without electric light.
+    sources: [yetish2015, siegel-talk]
+  - text: In a village in Madagascar without electricity, people slept about 6.5 hours with many interruptions. Giving them portable lights did not measurably change their sleep times.
+    sources: [samson2017]
+  - text: A comparison of 54 population-level studies rejected the idea that industrial life has shortened sleep.
+    sources: [samson2025]
+alternatives:
+  - name: Temperature
+    text: In the three-society study, sleep followed the nightly fall in temperature more closely than darkness. Heated homes may matter as much as lamps.
+    sources: [yetish2015]
+  - name: Work, school and entertainment
+    text: Electricity arrives together with televisions, more comfortable homes and new schedules. Any of these can delay bedtime.
+    sources: [delaiglesia2015]
+  - name: Safer and more comfortable beds
+    text: Industrial societies may sleep longer because their sleeping places are safer and more comfortable.
+    sources: [samson2025]
+would_count_against:
+  - People without electric light regularly sleep no longer than people with it. Several studies already found this.
+  - Bringing light to a community that had none does not change when or how long people sleep.
+scores:
+  ancestral:
+    score: 2
+    state: supported
+    reason: Sleep has been recorded in several societies without electric light on two continents. They are living people, not ancestors, and sleep leaves no fossils.
+    sources: [yetish2015, samson2017, delaiglesia2015]
+  modern:
+    score: 3
+    state: supported
+    reason: Electric light did not exist before modern times, so this difference is true by definition.
+    sources: [wright2013, delaiglesia2015]
+  cause:
+    score: 2
+    state: mixed
+    reason: Experiments show that evening light makes the body clock run later. Broader comparisons do not show that it has made sleep shorter overall.
+    sources: [chang2015, phillips2019, wright2013, yetish2015, samson2025]
+  distinct:
+    score: 1
+    state: mixed
+    reason: The claim predicts longer sleep without electricity. That held in one pair of communities and failed in broader comparisons.
+    sources: [delaiglesia2015, yetish2015, samson2017, samson2025]
+past_note: The Hadza, San, Tsimane, Toba/Qom and Malagasy people in these studies are present-day communities with their own histories. They show that people can live without electric light and still sleep 6 to 7 hours. They do not show how people slept 50,000 years ago.

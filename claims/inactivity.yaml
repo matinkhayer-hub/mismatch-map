@@ -1,0 +1,71 @@
+id: inactivity
+topic: Physical inactivity
+order: 3
+question: Are our bodies built to move?
+popular_version: We evolved to run all day, so sitting is the new smoking.
+claim: Human bodies evolved with daily physical activity, so long-term inactivity raises the risk of heart disease and early death.
+bottom_line: Good evidence shows that people were active in the past and that activity helps the heart. How much inactivity itself shortens life is still debated, and ordinary biology explains the harm without a special evolutionary story.
+observed:
+  - text: Hadza adults averaged about 135 minutes a day of moderate or vigorous activity, more than 14 times the level in large US studies.
+    sources: [raichlen2017]
+  - text: In eight studies with activity monitors, the most active quarter of adults had a much lower death rate than the least active quarter over about six years.
+    sources: [ekelund2019]
+  - text: In 270 randomized trials taken together, exercise training lowered resting blood pressure.
+    sources: [edwards2023]
+  - text: Hadza adults also rested almost 10 hours a day, about as much as people in industrial societies.
+    sources: [raichlen2020]
+inferred:
+  - text: Human anatomy appears shaped by long-distance walking and running, judging from fossils and comparisons with other apes.
+    sources: [carta-activity]
+  - text: Inactivity probably contributes to heart disease, because exercise lowers blood pressure, which is a known risk factor.
+    sources: [edwards2023, ekelund2019]
+hypothesis:
+  - text: Bodies may depend on regular muscle work because evolution never prepared them for long inactivity. One version says that chairs, not rest itself, are the new problem.
+    sources: [raichlen2020]
+evidence_for:
+  - text: 85% of Tsimane adults aged 40 or older had no measurable calcium in their heart arteries. They are very active, but they also differ in diet, weight and smoking.
+    sources: [kaplan2017]
+  - text: Exercise training lowered the upper blood pressure value by about 4.5 mm Hg on average in trials of aerobic exercise.
+    sources: [edwards2023]
+  - text: Activity and lower death rates go together in a stepwise way across studies that measured movement with devices.
+    sources: [ekelund2019]
+evidence_against:
+  - text: Among 22,750 Finnish twins, active groups had at most a 7% lower risk of death after other habits were counted. The authors think shared genes and early illness explain much of the usual link.
+    sources: [kankaanpaa2025]
+  - text: Hadza adults use about the same total energy a day as Westerners of the same body size, so low activity is a weak explanation for obesity.
+    sources: [pontzer2012, mcgrosky2025]
+alternatives:
+  - name: Illness comes first
+    text: People who are already unwell move less, so inactivity can be a sign of poor health as well as a cause.
+    sources: [kankaanpaa2025]
+  - name: Shared genes and habits
+    text: Genes, smoking, diet and income can affect both activity and lifespan.
+    sources: [kankaanpaa2025]
+  - name: Ordinary training biology
+    text: Muscles and blood vessels adapt to use. This explains why exercise helps without any claim about ancestors.
+    sources: [edwards2023]
+would_count_against:
+  - Identical twins with very different activity levels have the same heart health and lifespan.
+  - Foraging or farming groups with low activity have equally healthy hearts when diet, weight and smoking are similar.
+scores:
+  ancestral:
+    score: 3
+    state: supported
+    reason: Fossil anatomy and measurements in several living societies agree that people regularly walked long distances.
+    sources: [carta-activity, raichlen2017]
+  modern:
+    score: 3
+    state: supported
+    reason: The gap in moderate and vigorous activity is very large and has been measured with devices. Resting time, however, looks similar.
+    sources: [raichlen2017, raichlen2020]
+  cause:
+    score: 2
+    state: mixed
+    reason: Trials show that exercise lowers blood pressure, and cohort studies link activity to longer life. Twin data suggest that the effect on lifespan is smaller than it looks.
+    sources: [edwards2023, ekelund2019, kankaanpaa2025]
+  distinct:
+    score: 1
+    state: untested
+    reason: The idea that active resting postures protect health is a distinct prediction, but its effect on health has not been tested in these sources. Ordinary biology predicts the rest.
+    sources: [raichlen2020, pontzer2012]
+past_note: The Hadza and Tsimane are present-day peoples. The Tsimane farm and hunt with guns, and both groups face infections and conditions that differ from the past. Fossils give separate, more direct evidence about ancient bodies.

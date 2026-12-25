@@ -1,0 +1,73 @@
+id: snakes-cars
+topic: Fear of snakes and fear of cars
+order: 2
+question: Why do snakes scare us more than cars?
+popular_version: Cars kill far more people than snakes, but we fear snakes because our brains are still wired for the savanna.
+claim: People learn to fear snakes more easily than cars because snakes, unlike cars, were a danger to our ancestors.
+bottom_line: Snakes were a real danger in the past, and babies notice them early. But the best-known prediction, that fear of snakes is learned more firmly, failed in most experiments.
+observed:
+  - text: Learned fear of snake and spider pictures outlasted fear of neutral pictures in 10 of 32 experiments.
+    sources: [ahs2018]
+  - text: Infants looked at snakes faster than at flowers, and six-month-olds' pupils widened more for snakes than for fish.
+    sources: [lobue2010, hoehl2017]
+  - text: Adults found modern threats such as guns and syringes in pictures as quickly as snakes and spiders, and sometimes faster.
+    sources: [blanchette2006]
+  - text: Road crashes kill about 1.16 million people a year. Snakebites kill an estimated 81,410 to 137,880.
+    sources: [who-road, who-snake]
+inferred:
+  - text: Snakes were probably a regular danger for ancient humans, since they attack foragers and many other primates.
+    sources: [headland2011]
+  - text: Humans may be quick to notice snakes from an early age. Noticing is not the same as fearing.
+    sources: [lobue2010, hoehl2017]
+hypothesis:
+  - text: A special fear system, shaped by ancient dangers, makes fear of snakes easier to learn than fear of modern dangers.
+    sources: [ohman2001]
+evidence_for:
+  - text: Among the Agta of the Philippines, 26% of adult men had survived a python attack while the group lived as hunter-gatherers.
+    sources: [headland2011]
+  - text: Babies respond to snakes before they could have had much experience with them.
+    sources: [lobue2010, hoehl2017]
+  - text: An influential review linked results from human and monkey learning studies to a fear system that favours ancient dangers.
+    sources: [ohman2001]
+evidence_against:
+  - text: A systematic review found that 22 of 32 experiments did not support longer-lasting learned fear of snakes and spiders. Its authors concluded that the theory does not explain where phobias come from.
+    sources: [ahs2018]
+  - text: Fast detection is not special to ancient dangers. Guns and syringes were found just as fast.
+    sources: [blanchette2006]
+  - text: In one study, harmless animals were found among plants as quickly as snakes and spiders.
+    sources: [lipp2004]
+alternatives:
+  - name: Learning and culture
+    text: People can learn from others and from stories which things are dangerous. Fast detection of guns and syringes shows that learned dangers can get the same priority.
+    sources: [blanchette2006]
+  - name: Animals catch the eye
+    text: Some snake effects may really be effects of any animal among plants, or of an unusual shape.
+    sources: [lipp2004]
+  - name: Familiarity
+    text: Most people meet cars every day without harm, which could weaken fear. This is a plausible idea that the sources here did not test.
+    sources: []
+would_count_against:
+  - Learned fear of snakes fades as fast as learned fear of harmless things. Most experiments already found this.
+  - People learn to fear modern dangers just as easily when experience and exposure are matched.
+scores:
+  ancestral:
+    score: 2
+    state: supported
+    reason: Records from a foraging people and from many primate species agree that snakes were a danger. Direct evidence from ancient humans is missing.
+    sources: [headland2011]
+  modern:
+    score: 3
+    state: supported
+    reason: Cars are new, and road crashes kill roughly ten times as many people as snakebites.
+    sources: [who-road, who-snake]
+  cause:
+    score: 1
+    state: mixed
+    reason: Infants react to snakes early, but most learning experiments do not show that fear of snakes is learned more firmly. None of the sources compared snakes with cars directly.
+    sources: [lobue2010, hoehl2017, ahs2018]
+  distinct:
+    score: 0
+    state: contradicted
+    reason: The theory's best-known prediction failed in 22 of 32 experiments, and modern weapons are found as fast as snakes. The infant results still leave the question open.
+    sources: [ahs2018, blanchette2006, lipp2004]
+past_note: The Agta were living as hunter-gatherers when they were studied, in a forest with very large pythons. Their experience shows that snakes can be a serious danger to foragers. It does not measure how dangerous snakes were for all ancient humans.
