@@ -25,10 +25,12 @@ evidence_for:
     sources: [kivimaki2012]
   - text: Social rank can affect stress physiology and health in primates, so social pressure can matter for the body.
     sources: [sapolsky2005]
+  - text: A review of wild mammals argues that long-lasting stress in nature is adaptive and does not make animals ill. That would fit the claim, but the baboon results below point the other way.
+    sources: [boonstra2013]
 evidence_against:
   - text: Wild baboons with long-lasting high stress hormones also live shorter lives. The cost is not limited to modern settings.
     sources: [campos2021]
-  - text: A review of wild mammals argues that some species do face chronic stress, for example when predators stay common, and that their long response can be adaptive.
+  - text: A review of wild mammals argues that some species do face chronic stress, for example when predators stay common. So stress in nature is not always short.
     sources: [boonstra2013]
   - text: Among Hadza men, lower status did not go with a higher long-term stress hormone, so social pressure does not have the same effect everywhere.
     sources: [fedurek2023]
@@ -64,6 +66,6 @@ scores:
   distinct:
     score: 0
     state: contradicted
-    reason: If only modern pressures were harmful, animals living in natural conditions should not pay for long-lasting stress. Wild baboons do.
-    sources: [campos2021]
+    reason: If only modern pressures were harmful, animals in natural conditions should not pay for long-lasting stress. One review argues that they do not, but the best data found, from wild baboons, show a cost.
+    sources: [campos2021, boonstra2013]
 past_note: Baboons are not our ancestors, but they live in natural conditions. The Tsimane are a living population with growing links to markets. Together they make a past without lasting stress less likely, but they do not measure it.

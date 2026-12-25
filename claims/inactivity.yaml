@@ -51,8 +51,8 @@ scores:
   ancestral:
     score: 3
     state: supported
-    reason: Fossil anatomy points to regular long-distance walking, and a review of foragers and other small-scale societies reports high daily activity.
-    sources: [carta-activity, pontzer2018, raichlen2017]
+    reason: Fossil anatomy points to regular long-distance walking. Hadza foragers and Tsimane farmers and hunters both have high daily activity, and a review describes the same for small-scale societies.
+    sources: [carta-activity, raichlen2017, kaplan2017, pontzer2018]
   modern:
     score: 3
     state: supported

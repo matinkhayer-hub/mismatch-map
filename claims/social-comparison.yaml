@@ -63,7 +63,7 @@ scores:
   cause:
     score: 2
     state: mixed
-    reason: Experiments show a small drop in mood right after upward comparison. Studies of whole platforms find small or unclear effects and do not isolate comparison.
+    reason: Many experiments, in 48 articles, test exactly this kind of comparison and find a small negative effect. Lasting harm is not shown, and studies of whole platforms find small or unclear effects.
     sources: [mccomb2023, allcott2020, ferguson2025]
   distinct:
     score: 0

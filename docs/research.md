@@ -333,9 +333,9 @@ tell us about the past.
 - **Citation:** Kaplan, Thompson, Trumble et al. (2017). The Lancet. https://doi.org/10.1016/S0140-6736(17)30752-3
 - **Type:** cross-sectional study with CT scans
 - **What was read:** full text opened: abstract, key results and limits read
-- **Main finding:** 85% of Tsimane adults aged 40 or older had no measurable calcium in their heart arteries, the lowest level of coronary disease reported at the time.
+- **Main finding:** 85% of Tsimane adults aged 40 or older had no measurable calcium in their heart arteries, the lowest level of coronary disease reported at the time. The paper also reports that Tsimane men are active for about 6 to 7 hours a day and women for 4 to 6.
 - **Sample:** 705 Tsimane adults, compared with published US data.
-- **Limits:** Cross-sectional. The authors say the separate effects of diet, activity, weight and smoking are still unknown.
+- **Limits:** Cross-sectional. The authors say the separate effects of diet, activity, weight and smoking are still unknown. The activity figures come from an earlier study that the paper cites.
 - **What it can say about the past:** The Tsimane also farm, fish and hunt with guns, so they are not a model of ancient foragers.
 - **What it means here:** Consistent with the claim, but cannot isolate inactivity as the cause.
 
@@ -370,7 +370,7 @@ tell us about the past.
 - **Sample:** Published studies of foragers, farmers and herders, with new data from the Hadza of Tanzania.
 - **Limits:** Only the abstract was read. It does not say how many societies had activity measured with devices.
 - **What it can say about the past:** Living societies, discussed together with fossil and archaeological finds.
-- **What it means here:** Shows that high activity is not special to one foraging group.
+- **What it means here:** Suggests that high activity is common in small-scale societies, without saying how many were measured.
 
 ### pontzer2012: Hunter-Gatherer Energetics and Human Obesity (critique or challenge)
 
@@ -663,11 +663,11 @@ tell us about the past.
 - **Citation:** Hoehl, Hellmer, Johansson et al. (2017). Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2017.01710
 - **Type:** laboratory experiment
 - **What was read:** full text opened: abstract, key results and limits read
-- **Main finding:** Six-month-old infants' pupils widened more for spiders than flowers and more for snakes than fish.
-- **Sample:** Six-month-old infants in two small studies.
+- **Main finding:** Six-month-old infants' pupils widened more for spiders than for flowers. For snakes against fish the results differed. There was no difference when the same infants saw both, but there was one when separate groups saw only snakes or only fish.
+- **Sample:** Six-month-old infants in two small studies. The group comparison had 16 infants per group.
 - **Limits:** Wider pupils show arousal, not fear. No modern dangers were tested.
 - **What it can say about the past:** The authors read it as evolved preparedness. That is an inference.
-- **What it means here:** Supports an early readiness to respond to snakes.
+- **What it means here:** Weak support for an early readiness to respond to snakes.
 
 ### headland2011: Hunter-gatherers and other primates as prey, predators, and competitors of snakes
 

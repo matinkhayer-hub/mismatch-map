@@ -8,7 +8,7 @@ bottom_line: Snakes were a real danger in the past, and babies notice them early
 observed:
   - text: Learned fear of snake and spider pictures outlasted fear of neutral pictures in 10 of 32 experiments.
     sources: [ahs2018]
-  - text: Infants looked at snakes faster than at flowers, and six-month-olds' pupils widened more for snakes than for fish.
+  - text: Infants looked at snakes faster than at flowers. Six-month-olds' pupils widened more for snakes than for fish in one small test, but not in another.
     sources: [lobue2010, hoehl2017]
   - text: Adults found modern threats such as guns and syringes in pictures as quickly as snakes and spiders, and sometimes faster.
     sources: [blanchette2006]
@@ -25,7 +25,7 @@ hypothesis:
 evidence_for:
   - text: Among the Agta of the Philippines, 26% of adult men had survived a python attack while the group lived as hunter-gatherers.
     sources: [headland2011]
-  - text: Babies respond to snakes before they could have had much experience with them.
+  - text: Babies noticed snakes quickly before they could have had much experience with them. The evidence from their pupils is mixed.
     sources: [lobue2010, hoehl2017]
   - text: An influential review linked results from human and monkey learning studies to a fear system that favours ancient dangers.
     sources: [ohman2001]
@@ -63,7 +63,7 @@ scores:
   cause:
     score: 1
     state: mixed
-    reason: Infants react to snakes early, but most learning experiments do not show that fear of snakes is learned more firmly. None of the sources compared snakes with cars directly.
+    reason: Infants notice snakes early, but most learning experiments do not show that fear of snakes is learned more firmly. None of the sources compared snakes with cars directly.
     sources: [lobue2010, hoehl2017, ahs2018]
   distinct:
     score: 0

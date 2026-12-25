@@ -18,7 +18,7 @@ shows, for ten such claims, how good the evidence is and what else could explain
 
 ![Four ratings for one claim](docs/images/claim.jpg)
 
-![All claims side by side](docs/images/compare.jpg)
+![Part of the table that compares all ten claims](docs/images/compare.jpg)
 
 ## Install and run
 

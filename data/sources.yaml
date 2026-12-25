@@ -426,9 +426,9 @@
   doi: 10.1016/S0140-6736(17)30752-3
   kind: cross-sectional study with CT scans
   access: sections
-  finding: 85% of Tsimane adults aged 40 or older had no measurable calcium in their heart arteries, the lowest level of coronary disease reported at the time.
+  finding: 85% of Tsimane adults aged 40 or older had no measurable calcium in their heart arteries, the lowest level of coronary disease reported at the time. The paper also reports that Tsimane men are active for about 6 to 7 hours a day and women for 4 to 6.
   sample: 705 Tsimane adults, compared with published US data.
-  limits: Cross-sectional. The authors say the separate effects of diet, activity, weight and smoking are still unknown.
+  limits: Cross-sectional. The authors say the separate effects of diet, activity, weight and smoking are still unknown. The activity figures come from an earlier study that the paper cites.
   past: The Tsimane also farm, fish and hunt with guns, so they are not a model of ancient foragers.
   use: Consistent with the claim, but cannot isolate inactivity as the cause.
 - id: ekelund2019
@@ -475,7 +475,7 @@
   sample: Published studies of foragers, farmers and herders, with new data from the Hadza of Tanzania.
   limits: Only the abstract was read. It does not say how many societies had activity measured with devices.
   past: Living societies, discussed together with fossil and archaeological finds.
-  use: Shows that high activity is not special to one foraging group.
+  use: Suggests that high activity is common in small-scale societies, without saying how many were measured.
 - id: pontzer2012
   section: topic
   critique: true
@@ -888,11 +888,11 @@
   doi: 10.3389/fpsyg.2017.01710
   kind: laboratory experiment
   access: sections
-  finding: Six-month-old infants' pupils widened more for spiders than flowers and more for snakes than fish.
-  sample: Six-month-old infants in two small studies.
+  finding: Six-month-old infants' pupils widened more for spiders than for flowers. For snakes against fish the results differed. There was no difference when the same infants saw both, but there was one when separate groups saw only snakes or only fish.
+  sample: Six-month-old infants in two small studies. The group comparison had 16 infants per group.
   limits: Wider pupils show arousal, not fear. No modern dangers were tested.
   past: The authors read it as evolved preparedness. That is an inference.
-  use: Supports an early readiness to respond to snakes.
+  use: Weak support for an early readiness to respond to snakes.
 - id: headland2011
   section: topic
   authors: [Headland, Greene]
