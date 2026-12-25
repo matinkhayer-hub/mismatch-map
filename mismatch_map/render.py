@@ -1,9 +1,12 @@
 """Small HTML builders used by the Streamlit pages. All text from data files is escaped."""
 from html import escape
+from urllib.parse import quote
 
 from mismatch_map.data import ACCESS_LABELS, QUESTIONS, ROOT, STATES, source_label, source_link
 
-CSS = f"<style>{(ROOT / 'mismatch_map' / 'style.css').read_text(encoding='utf-8')}</style>"
+HERE = ROOT / "mismatch_map"
+CONTOURS = "data:image/svg+xml," + quote((HERE / "contours.svg").read_text(encoding="utf-8").strip(), safe=" /:=,")
+CSS = f"<style>{(HERE / 'style.css').read_text(encoding='utf-8').replace('CONTOURS', CONTOURS)}</style>"
 
 
 def pips(score):
