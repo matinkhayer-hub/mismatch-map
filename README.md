@@ -61,7 +61,7 @@ Your browser opens by itself. If it does not, go to http://localhost:8501. To st
 ## What we found
 
 - **The past is often guessed.** Only four of the ten claims score 2 or more for evidence about the ancestral environment.
-- **Harm is easier to show than evolution.** Time outdoors clearly lowers new cases of short-sightedness, but no source
+- **A cause is easier to show than an evolutionary reason.** Time outdoors clearly lowers new cases of short-sightedness, but no source
   shows that evolution explains it better than ordinary light biology.
 - **No claim scores above 1 of 3 on the last question,** which asks for a prediction that competing explanations do not
   make. This does not prove the claims false. For five claims we found no test of such a prediction. For two, the best
