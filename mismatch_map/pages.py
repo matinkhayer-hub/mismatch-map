@@ -34,7 +34,8 @@ def not_advice():
     )
 
 
-def topic_list(claims):
+def explore():
+    claims, _ = get_data()
     st.title("Is it really in our evolution?")
     st.write(
         "Popular books and videos often say that modern problems come from living in a world we did not evolve for. "
@@ -97,13 +98,13 @@ def claim_page(claim, sources):
     not_advice()
 
 
-def explore():
+def one_claim():
     claims, sources = get_data()
-    chosen = next((c for c in claims if c["id"] == st.query_params.get("claim")), None)
+    chosen = next((c for c in claims if c["id"] == st.query_params.get("id")), None)
     if chosen:
         claim_page(chosen, sources)
     else:
-        topic_list(claims)
+        explore()
 
 
 def guess_first():
@@ -128,7 +129,7 @@ def guess_first():
                 )
                 for q in QUESTIONS
             }
-            if st.form_submit_button("Show the ratings", type="primary"):
+            if st.form_submit_button("Show the ratings"):
                 if None in answers.values():
                     st.warning("Please answer all four questions first.")
                 else:

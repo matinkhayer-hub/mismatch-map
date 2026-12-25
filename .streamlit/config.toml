@@ -8,5 +8,4 @@ showEmailPrompt = false
 [client]
 toolbarMode = "minimal"
 
-[theme]
-primaryColor = "#257de0"
+# No [theme] here on purpose: a custom theme would switch off automatic dark mode.

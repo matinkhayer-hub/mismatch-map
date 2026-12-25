@@ -54,7 +54,7 @@ def items(entries, sources):
 
 
 def score_row(question, entry, sources, guess=None):
-    guessed = f' <span class="mm-state">Your guess: {guess}</span>' if guess is not None else ""
+    guessed = f'<br><span class="mm-state">Your guess: {guess} of 3</span>' if guess is not None else ""
     return (
         f'<div class="mm-score"><b>{escape(QUESTIONS[question]["full"])}</b><br>'
         f'{pips(entry["score"])} <span class="mm-state">{entry["state"]}: {escape(STATES[entry["state"]])}</span>{guessed}'
@@ -64,7 +64,7 @@ def score_row(question, entry, sources, guess=None):
 
 def claim_link(claim, text):
     # A normal link, not a button: it opens the page at the top and can be shared or bookmarked.
-    return f'<a href="./?claim={escape(claim["id"], quote=True)}" target="_self">{escape(text)}</a>'
+    return f'<a href="./claim?id={escape(claim["id"], quote=True)}" target="_self">{escape(text)}</a>'
 
 
 def comparison_table(claims):

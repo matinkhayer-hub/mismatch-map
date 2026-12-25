@@ -96,6 +96,8 @@ def source_link(source):
 
 def source_label(source):
     """Short in-text label such as 'Yetish et al. 2015'."""
+    if source.get("label"):  # web pages: two pages by one organisation would otherwise look the same
+        return source["label"]
     names = source["authors"]
     if source.get("et_al") or len(names) > 2:
         who = f"{names[0]} et al."

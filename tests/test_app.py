@@ -23,15 +23,15 @@ def page(name):
 def test_start_page_lists_all_topics_without_giving_away_scores():
     text = everything(AppTest.from_file(str(ROOT / "app.py"), default_timeout=20).run())
     for claim in CLAIMS:
-        assert claim["question"] in text and f"?claim={claim['id']}" in text
+        assert claim["question"] in text and f"claim?id={claim['id']}" in text
     assert "No expert has reviewed them yet" in text
     assert "of 3" not in text
 
 
 @pytest.mark.parametrize("claim", CLAIMS, ids=CLAIM_IDS)
 def test_claim_page_is_complete(claim):
-    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=20)
-    app.query_params["claim"] = claim["id"]
+    app = page("one_claim")
+    app.query_params["id"] = claim["id"]
     text = everything(app.run())
     assert app.title[0].value == claim["question"]
     for heading in ["For the claim", "Against the claim", "Competing explanations", "Sources"]:
@@ -44,8 +44,8 @@ def test_claim_page_is_complete(claim):
 
 
 def test_unknown_claim_falls_back_to_the_topic_list():
-    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=20)
-    app.query_params["claim"] = "<script>"
+    app = page("one_claim")
+    app.query_params["id"] = "<script>"
     assert app.run().title[0].value == "Is it really in our evolution?"
 
 
@@ -71,7 +71,7 @@ def test_compare_shows_and_sorts_all_claims():
     assert all(c["topic"] in text for c in CLAIMS)
     app.selectbox[0].set_value("Cause").run()
     table = next(m.value for m in app.markdown if "mm-table" in m.value)
-    order = sorted(CLAIMS, key=lambda c: table.index(f"?claim={c['id']}"))
+    order = sorted(CLAIMS, key=lambda c: table.index(f"claim?id={c['id']}\""))
     scores = [c["scores"]["cause"]["score"] for c in order]
     assert scores == sorted(scores, reverse=True)
 

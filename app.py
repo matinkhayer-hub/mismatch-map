@@ -14,12 +14,12 @@ except DataError as error:
     st.code(str(error))
     st.stop()
 
-st.navigation(
-    [
-        st.Page(pages.explore, title="Explore", default=True),
-        st.Page(pages.guess_first, title="Guess first", url_path="guess"),
-        st.Page(pages.compare, title="Compare", url_path="compare"),
-        st.Page(pages.about, title="How ratings work", url_path="method"),
-    ],
-    position="top",
-).run()
+menu = [
+    st.Page(pages.explore, title="Explore", default=True),
+    st.Page(pages.guess_first, title="Guess first", url_path="guess"),
+    st.Page(pages.compare, title="Compare", url_path="compare"),
+    st.Page(pages.about, title="How ratings work", url_path="method"),
+]
+if "id" in st.query_params:  # the claim page has its own address, and is in the menu only while it is open
+    menu.insert(1, st.Page(pages.one_claim, title="This claim", url_path="claim"))
+st.navigation(menu, position="top").run()

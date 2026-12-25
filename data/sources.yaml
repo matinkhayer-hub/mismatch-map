@@ -908,6 +908,7 @@
   past: One recent group, supported by evidence across primates that contact with snakes is ancient.
   use: Good evidence that snakes were a real danger for people like our ancestors.
 - id: who-road
+  label: WHO on road crashes
   section: topic
   authors: [World Health Organization]
   year: 2026
@@ -923,6 +924,7 @@
   past: Says nothing about the past.
   use: Shows how large the modern danger is.
 - id: who-snake
+  label: WHO on snakebites
   section: topic
   authors: [World Health Organization]
   year: 2026
