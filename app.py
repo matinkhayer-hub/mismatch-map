@@ -2,14 +2,19 @@
 import streamlit as st
 
 from mismatch_map import render
-from mismatch_map.data import QUESTIONS, SCALE, STATES, DataError, cited_ids, load_all, source_label
+from mismatch_map.data import CLAIMS_DIR, QUESTIONS, SCALE, SOURCES_FILE, STATES, DataError, cited_ids, load_all, source_label
 
 st.set_page_config(page_title="Mismatch Map", page_icon=":material/balance:", layout="centered")
 
 
 @st.cache_data
-def get_data():
+def load_cached(changed_at):
     return load_all()
+
+
+def get_data():
+    # The change times are part of the cache key, so an edited claim file shows up after a page reload.
+    return load_cached(tuple((str(f), f.stat().st_mtime) for f in [SOURCES_FILE, *sorted(CLAIMS_DIR.glob("*.yaml"))]))
 
 
 def html(text):
