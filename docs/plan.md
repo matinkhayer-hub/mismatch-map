@@ -31,10 +31,12 @@ Psychology students, teachers, science writers and curious people without a rese
 | `data/sources.yaml` | One record for each source: citation, link, finding, sample, limits, and what it can say about the past |
 | `claims/*.yaml` | One file for each claim. It cites sources by their id |
 | `data/ratings_pass1.yaml`, `data/ratings_pass2.yaml` | The two rating passes, kept as they were written |
+| `data/corrections.yaml` | Later changes to a score, each with a date and a reason |
 | `mismatch_map/data.py` | Loads the files and checks them |
 | `mismatch_map/validate.py` | Runs the same checks from the command line |
 | `mismatch_map/render.py` | Turns the data into safe HTML |
-| `app.py` | The Streamlit pages |
+| `mismatch_map/ratings.py` | Works out the published scores from the two passes and any corrections |
+| `mismatch_map/pages.py`, `app.py` | The Streamlit pages |
 | `scripts/` | Builds the generated documents and checks citations online |
 | `tests/` | Offline tests for the data rules, the ratings and the pages |
 
