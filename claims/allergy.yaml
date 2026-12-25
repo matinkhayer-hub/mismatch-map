@@ -1,0 +1,68 @@
+id: allergy
+topic: Allergies and contact with microbes
+order: 10
+question: Are we too clean for our immune system?
+popular_version: We are too clean. Without dirt and worms, our immune system gets bored and attacks pollen.
+claim: The immune system evolved with constant contact with microbes and parasites, so losing that contact early in life leads to more allergies and asthma.
+bottom_line: Contact with some farm microbes seems to protect children from asthma. The part about parasites is not supported, and an expert review says that home cleanliness is unlikely to be a main cause.
+observed:
+  - text: Asthma was found in 5.2% of Amish schoolchildren and 21.3% of Hutterite schoolchildren. The groups have similar ancestry, but Amish farms are traditional and Hutterite farms are industrial.
+    sources: [stein2016]
+  - text: Dust from Amish homes held about 6.8 times as much endotoxin, a bacterial substance, as dust from Hutterite homes. The Amish dust protected mice from allergic asthma.
+    sources: [stein2016]
+  - text: Across 80 studies, infection with parasitic worms was not linked overall to fewer allergic diseases.
+    sources: [arrais2022]
+  - text: In two trials with 130 adults, giving parasitic worms did not reduce hay fever symptoms and caused more stomach problems.
+    sources: [croft2012]
+inferred:
+  - text: Some microbes in traditional farm homes probably help to train the immune system in childhood.
+    sources: [stein2016]
+  - text: Different kinds of contact should be kept apart. Farm microbes, infections, household dirt and worms do not have the same effects.
+    sources: [bloomfield2016, arrais2022]
+hypothesis:
+  - text: The immune system may depend on harmless microbes that humans have long lived with. This is often called the old friends idea.
+    sources: [bloomfield2016]
+evidence_for:
+  - text: Two farming groups with similar ancestry had very different asthma rates, and dust from the homes of the less affected group protected mice.
+    sources: [stein2016]
+  - text: An expert review accepts that contact with microbes helps to regulate immunity.
+    sources: [bloomfield2016]
+evidence_against:
+  - text: A meta-analysis found no overall protection from parasitic worms. One roundworm was even linked to more sensitive airways in children.
+    sources: [arrais2022]
+  - text: Treating adults with worms did not reduce hay fever. This tests treatment in adults, not contact in early life.
+    sources: [croft2012]
+  - text: An expert review found no confirmed evidence that personal or home cleanliness raises the risk of allergies. It calls the popular name, the hygiene hypothesis, misleading.
+    sources: [bloomfield2016]
+alternatives:
+  - name: Specific farm exposures
+    text: The protection may come from particular substances in traditional barns, not from a general loss of ancient contact.
+    sources: [stein2016]
+  - name: Air, housing and diet
+    text: Pollution, indoor living and food have also changed. These are plausible ideas that the sources here did not test directly.
+    sources: []
+would_count_against:
+  - Children who grow up with many harmless microbes from birth have as many allergies as other children in long studies.
+  - Parasites give no protection. Current evidence already points this way, which weakens that part of the claim.
+scores:
+  ancestral:
+    score: 1
+    state: untested
+    reason: It is reasonable that people long lived with many microbes, but no source here measures past contact and links it to immunity.
+    sources: [bloomfield2016]
+  modern:
+    score: 2
+    state: supported
+    reason: Microbial material differed strongly between two kinds of farm homes, and an expert review describes a wider loss of contact. Neither measures the distant past.
+    sources: [stein2016, bloomfield2016]
+  cause:
+    score: 2
+    state: mixed
+    reason: A natural comparison of children agrees with an experiment in mice for farm microbes. It is small, and the evidence on parasites goes the other way.
+    sources: [stein2016, arrais2022, croft2012]
+  distinct:
+    score: 1
+    state: mixed
+    reason: The idea predicts protection from microbes and also from parasites. The first part fits the farm study, and the second mostly fails.
+    sources: [stein2016, arrais2022]
+past_note: The Amish and Hutterites are both modern farming communities. Neither is a picture of ancient life. This page is not a reason to skip washing hands or to seek out parasites, which can cause serious illness.

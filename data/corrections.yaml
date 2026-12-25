@@ -1,0 +1,20 @@
+# Changes to published scores after the two rating passes. The pass files themselves are never edited.
+# Each entry says what changed, when, and why. "from" must equal the score that was published before.
+- claim: notifications
+  question: cause
+  date: 2026-12-25
+  from: {score: 2, state: mixed}
+  to: {score: 1, state: mixed}
+  why: >-
+    While writing the claim page, each source was checked against the exact claim. The two-week trial blocked mobile
+    internet, while calls and texts still worked, so it did not test notifications. Only one short laboratory study did.
+    The method gives that a 1.
+- claim: sugar-fat
+  question: cause
+  date: 2026-12-25
+  from: {score: 2, state: mixed}
+  to: {score: 1, state: mixed}
+  why: >-
+    While writing the claim page, each source was checked against the exact claim. The trial that made people overeat
+    offered meals matched for sugar and fat, so it did not test a liking for them. What remains is a short laboratory
+    study on how much people will pay for food. The method gives that a 1.

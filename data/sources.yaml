@@ -462,6 +462,20 @@
   limits: Leisure activity was self-reported at three time points, and work activity was not the focus. Moderately active identical twins still did better than inactive ones in one analysis.
   past: Says nothing about the past.
   use: The strongest challenge to reading the mortality data as pure cause and effect.
+- id: pontzer2018
+  section: topic
+  authors: [Pontzer, Wood, Raichlen]
+  year: 2018
+  title: Hunter-gatherers as models in public health
+  venue: Obesity Reviews
+  doi: 10.1111/obr.12785
+  kind: review with new data
+  access: abstract
+  finding: Reviews hunter-gatherers and other small-scale societies and reports high activity, over 100 minutes a day of moderate and vigorous activity, but total daily energy use similar to industrialized populations.
+  sample: Published studies of foragers, farmers and herders, with new data from the Hadza of Tanzania.
+  limits: Only the abstract was read. It does not say how many societies had activity measured with devices.
+  past: Living societies, discussed together with fossil and archaeological finds.
+  use: Shows that high activity is not special to one foraging group.
 - id: pontzer2012
   section: topic
   critique: true
@@ -782,7 +796,7 @@
   doi: 10.1002/oby.23137
   kind: field study
   access: abstract
-  finding: Food insecurity was common enough to study in a remote small-scale population, and its links to body fat and to a long-term stress hormone differed between children, men and women.
+  finding: Studied food insecurity in a remote small-scale population. In children, food insecurity went with more body fat, while a higher long-term stress hormone went with less. The pattern was weaker in men and absent in women.
   sample: 171 men, 164 women and 167 children.
   limits: Only the abstract was read. Cross-sectional.
   past: A living population that is increasingly connected to markets.
@@ -912,7 +926,7 @@
   section: topic
   authors: [World Health Organization]
   year: 2026
-  title: Snakebite envenoming (fact sheet)
+  title: Snakebite envenoming
   venue: World Health Organization
   url: https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming
   kind: public health fact sheet
@@ -1076,7 +1090,7 @@
   doi: 10.1177/1757913916650225
   kind: expert consensus review
   access: sections
-  finding: The authors accept that contact with microbes helps regulate immunity, but find no good evidence that household cleanliness causes allergies. They call the term hygiene hypothesis misleading and dangerous.
+  finding: The authors accept that contact with microbes helps regulate immunity, but find no confirmed evidence that personal or home cleanliness raises the risk of allergies. They call the term hygiene hypothesis misleading and dangerous.
   sample: Views of six experts plus a literature review.
   limits: Expert opinion. One author developed the rival old friends idea.
   past: General statements about microbes humans have long lived with.

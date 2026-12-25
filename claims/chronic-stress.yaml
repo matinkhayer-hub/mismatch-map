@@ -1,0 +1,69 @@
+id: chronic-stress
+topic: Long-lasting stress
+order: 7
+question: Is our stress response stuck in the savanna?
+popular_version: Stress was made for running from lions. Now emails keep the same alarm on all day.
+claim: The stress response evolved for short emergencies, so long-lasting modern pressures keep it switched on and damage health.
+bottom_line: Long-lasting stress is linked with poorer health. But it is not only a modern problem, because wild animals and small-scale communities can face long-lasting pressure too.
+observed:
+  - text: Workers who reported job strain had a 23% higher rate of first coronary events in 13 European cohorts.
+    sources: [kivimaki2012]
+  - text: Wild female baboons with persistently high stress hormones died earlier. The modelled gap between the extremes was about 5.4 years.
+    sources: [campos2021]
+  - text: Food insecurity exists in remote Tsimane communities with little access to processed food. In children, it went with more body fat, while a higher long-term stress hormone went with less.
+    sources: [bethancourt2021]
+inferred:
+  - text: Long-lasting pressure probably existed long before modern life, since it is found in wild mammals and in a community that forages and farms.
+    sources: [boonstra2013, bethancourt2021]
+  - text: Job strain might add a modest amount to heart disease. If the link is causal, it would account for about 3.4% of cases.
+    sources: [kivimaki2012]
+hypothesis:
+  - text: Modern pressures may last longer than those of the past and keep the stress response active. None of the sources here compared how long stress lasts now and then.
+    sources: [kivimaki2012]
+evidence_for:
+  - text: Job strain and later heart disease go together in a large study, even when early cases are left out. The studies are observational.
+    sources: [kivimaki2012]
+  - text: Social rank can affect stress physiology and health in primates, so social pressure can matter for the body.
+    sources: [sapolsky2005]
+evidence_against:
+  - text: Wild baboons with long-lasting high stress hormones also live shorter lives. The cost is not limited to modern settings.
+    sources: [campos2021]
+  - text: A review of wild mammals argues that some species do face chronic stress, for example when predators stay common, and that their long response can be adaptive.
+    sources: [boonstra2013]
+  - text: Among Hadza men, lower status did not go with a higher long-term stress hormone, so social pressure does not have the same effect everywhere.
+    sources: [fedurek2023]
+alternatives:
+  - name: Hard conditions
+    text: Poor living conditions may raise stress hormones and also harm health directly. High hormones would then be a sign as well as a cause.
+    sources: [campos2021]
+  - name: Social organisation
+    text: Which ranks are most stressed depends on the species and how its groups work. The setting may matter more than whether it is modern.
+    sources: [sapolsky2005]
+  - name: Work, income and habits
+    text: Social position and habits such as smoking could explain the link with heart disease. The large study adjusted for them and the link hardly changed, so this explanation looks weak, although unmeasured differences may remain.
+    sources: [kivimaki2012]
+would_count_against:
+  - Long-lasting stress is as common in small-scale societies as in industrial ones. Some evidence already points this way.
+  - Wild animals that face long-lasting stress pay the same health cost. Evidence from baboons already points this way.
+scores:
+  ancestral:
+    score: 0
+    state: contradicted
+    reason: The sources found do not support a past with only short emergencies. Long-lasting stress is reported in wild mammals, and food insecurity in a small-scale community.
+    sources: [boonstra2013, campos2021, bethancourt2021]
+  modern:
+    score: 1
+    state: mixed
+    reason: Job strain is a modern kind of pressure, but no source shows that stress now lasts longer than it did before.
+    sources: [kivimaki2012, bethancourt2021]
+  cause:
+    score: 1
+    state: mixed
+    reason: The link between job strain and heart disease is modest and observational. High stress hormones in baboons may also reflect hard conditions.
+    sources: [kivimaki2012, campos2021]
+  distinct:
+    score: 0
+    state: contradicted
+    reason: If only modern pressures were harmful, animals living in natural conditions should not pay for long-lasting stress. Wild baboons do.
+    sources: [campos2021]
+past_note: Baboons are not our ancestors, but they live in natural conditions. The Tsimane are a living population with growing links to markets. Together they make a past without lasting stress less likely, but they do not measure it.

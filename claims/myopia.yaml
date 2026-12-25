@@ -1,0 +1,69 @@
+id: myopia
+topic: Short-sightedness and time indoors
+order: 9
+question: Do children become short-sighted because they grow up indoors?
+popular_version: Our eyes were made for the open savanna. Keep children inside and they will need glasses.
+claim: Children's eyes evolved to grow in bright outdoor light, so spending childhood mostly indoors makes more children short-sighted.
+bottom_line: Trials show that more time outdoors lowers the number of new cases of short-sightedness. This part is strong. The evolutionary part adds little so far, because no one has found a prediction that only it makes.
+observed:
+  - text: Adding 40 minutes of outdoor activity to each school day lowered new cases over three years from 39.5% to 30.4% in 12 schools in Guangzhou.
+    sources: [he2015]
+  - text: Across trials and cohort studies, more outdoor time went with fewer new cases. It did not slow the change in children who were already short-sighted.
+    sources: [xiong2017]
+  - text: Genetic evidence from 67,798 British adults suggests that more years of education cause more short-sightedness.
+    sources: [mountjoy2018]
+  - text: About 5% of adults were short-sighted in both an Indigenous group and a settler group in the Ecuadorian Amazon. Both groups had little or no schooling.
+    sources: [jimenez2004]
+inferred:
+  - text: Time outdoors probably prevents some new cases. Which part of it helps, such as bright light or looking far away, is not settled by these studies.
+    sources: [he2015, xiong2017]
+  - text: High rates are probably not inevitable, since they were low in two groups with little schooling.
+    sources: [jimenez2004]
+hypothesis:
+  - text: Eyes may need outdoor light to grow normally because they evolved in it. None of the sources here tests this against other explanations.
+    sources: [he2015]
+evidence_for:
+  - text: A large school trial and other trials show fewer new cases with more outdoor time.
+    sources: [he2015, xiong2017]
+  - text: Children from developed East and South-East Asian countries report less time outdoors than children from Australia or the United States, according to studies cited in one paper.
+    sources: [mountjoy2018]
+evidence_against:
+  - text: Years of education appear to raise short-sightedness. This points to schooling and near work as another cause, although more schooling may also mean less time outdoors.
+    sources: [mountjoy2018]
+  - text: More outdoor time did not slow the change in children who were already short-sighted, so it does not explain the whole course of the condition.
+    sources: [xiong2017]
+alternatives:
+  - name: Schooling and near work
+    text: Reading and other close work may affect the eye. Evidence for near work is less consistent than evidence for time outdoors.
+    sources: [mountjoy2018]
+  - name: Light biology without evolution
+    text: Bright light may affect how eyes grow in any child. This describes how it works and needs no claim about ancestors. The sources here did not test the two against each other.
+    sources: []
+  - name: Low schooling and outdoor life together
+    text: Low rates in the Amazon could come from little schooling, much time outdoors, or both. The study cannot separate them.
+    sources: [jimenez2004]
+would_count_against:
+  - Bright indoor light protects children as well as time outdoors. This would support the light part but make outdoor life itself less important.
+  - Children in small-scale societies who spend most of the day outdoors but attend school for many years become short-sighted just as often.
+scores:
+  ancestral:
+    score: 1
+    state: untested
+    reason: Eyesight of ancient people cannot be measured. One survey of living groups with little schooling found low rates, which is only indirect.
+    sources: [jimenez2004]
+  modern:
+    score: 1
+    state: mixed
+    reason: Time outdoors is reported to differ between modern countries, but no source here compares childhood today with the past.
+    sources: [mountjoy2018]
+  cause:
+    score: 3
+    state: supported
+    reason: A large school trial, other pooled trials and cohort studies agree that more time outdoors lowers the number of new cases.
+    sources: [he2015, xiong2017]
+  distinct:
+    score: 0
+    state: untested
+    reason: No source gives a prediction that ordinary light biology or schooling would not also make.
+    sources: [mountjoy2018, he2015]
+past_note: The two Ecuadorian groups are present-day adults with little schooling. They show that high rates are not found everywhere today. They do not show how well people saw in the distant past.

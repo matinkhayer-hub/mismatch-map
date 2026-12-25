@@ -82,6 +82,10 @@ none that evolution explains why. One total would hide that.
    claim order. Commit this as pass 2.
 4. Compare the passes. Where they differ, the **lower** score is published, and both scores and the reason are shown.
 
+5. *Added after both passes, on 2026-12-25.* While each claim page is written, every sentence is checked against its
+   source. If that shows that a published score breaks the definitions above, the score is corrected in
+   `data/corrections.yaml` with a date and a reason. The two pass files are never edited.
+
 ## Known weaknesses of this procedure
 
 - **The second pass was not blind.** The same AI system did both passes in one working session, so the first scores were

@@ -1,0 +1,73 @@
+id: social-comparison
+topic: Social comparison online
+order: 6
+question: Were our minds made for comparing ourselves with millions of people?
+popular_version: Our brains evolved for small tribes, so seeing perfect lives online every day makes us miserable.
+claim: Caring about status evolved in small groups, so constant exposure to people who seem better off on social media lowers well-being.
+bottom_line: Seeing people who seem better off online can lower mood a little, at least right away. Whether this adds up over time is debated, and the evolutionary part has hardly been tested.
+observed:
+  - text: Across 48 articles, seeing people who seem better off on social media lowered self-ratings and mood by a small amount on average.
+    sources: [mccomb2023]
+  - text: People paid to leave Facebook for four weeks reported slightly higher well-being, by about 0.09 standard deviations.
+    sources: [allcott2020]
+  - text: In a pooled analysis of experiments that asked people to cut down on social media, the average effect on well-being was not clearly different from zero.
+    sources: [ferguson2025]
+  - text: Digital technology use explained at most 0.4% of the differences in well-being between adolescents in three large data sets.
+    sources: [orben2019]
+inferred:
+  - text: Comparing upwards online probably hurts a little in the moment. Lasting harm does not follow from these short experiments.
+    sources: [mccomb2023]
+  - text: Status may have mattered for families in small communities, since children of influential mothers were healthier in one Amazonian community.
+    sources: [alami2020]
+hypothesis:
+  - text: A mind that tracks status in a small group may treat strangers online as real rivals. Theory papers propose that modern signals can mislead old mechanisms in this way.
+    sources: [li2017]
+evidence_for:
+  - text: Experiments show a small average drop in self-ratings and mood after seeing people who seem better off online.
+    sources: [mccomb2023]
+  - text: A large experiment found a small gain in well-being when people left Facebook. It did not isolate comparison from news, politics or time use.
+    sources: [allcott2020]
+  - text: In one Amazonian farming and foraging community, the mother's political influence went together with better child growth and less illness.
+    sources: [alami2020]
+evidence_against:
+  - text: A pooled analysis of reduction experiments found no clear average benefit from using social media less, and results varied a lot. These studies do not isolate comparison either.
+    sources: [ferguson2025]
+  - text: In 355,358 adolescents, the link between technology use and well-being was very small. This study covers all technology use, not comparison.
+    sources: [orben2019]
+  - text: Among Hadza men, hunting reputation and popularity were not related to a long-term stress hormone. Low status does not seem to be equally stressful everywhere.
+    sources: [fedurek2023]
+alternatives:
+  - name: General comparison
+    text: People may compare themselves with anyone in view, now or in the past, without a mechanism made for small groups. This is a plausible idea that the sources here did not test.
+    sources: []
+  - name: Lost time and news
+    text: Leaving a platform also changes how people spend time and how much news they see, which could affect well-being on its own.
+    sources: [allcott2020]
+  - name: Small effects in large groups
+    text: The average link with well-being may simply be too small to matter for most people.
+    sources: [orben2019]
+would_count_against:
+  - Comparing with strangers online affects people in the same way whether they grew up in small communities or in large cities.
+  - Long experiments that reduce only upward comparison do not change well-being.
+scores:
+  ancestral:
+    score: 1
+    state: mixed
+    reason: Status went with better child health in one small-scale community, but it was unrelated to a stress hormone in another. Two living groups cannot settle the question.
+    sources: [alami2020, fedurek2023]
+  modern:
+    score: 2
+    state: supported
+    reason: Social media is new, and many experiments study better-off people shown on it. How much more upward comparison people meet than before has not been measured here.
+    sources: [mccomb2023]
+  cause:
+    score: 2
+    state: mixed
+    reason: Experiments show a small drop in mood right after upward comparison. Studies of whole platforms find small or unclear effects and do not isolate comparison.
+    sources: [mccomb2023, allcott2020, ferguson2025]
+  distinct:
+    score: 0
+    state: untested
+    reason: No source tests a prediction that separates a mind made for small groups from ordinary comparison with other people.
+    sources: [li2017, mccomb2023]
+past_note: The Amazonian community and the Hadza are living people with their own histories. One study found a link with status and the other did not, so neither can stand for all small groups in the past.

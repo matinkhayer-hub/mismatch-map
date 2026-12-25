@@ -23,17 +23,22 @@ labels was added after pass 2, when the case came up.
 | myopia | distinct | 1 untested. Light biology and schooling explain the pattern without evolution. | 0 untested. No source states a prediction that light biology or schooling would not also make. | 0 untested |
 | loneliness | ancestral | 1 contradicted. Most members of foraging bands are not close kin, although siblings often live together. | 1 mixed. Adult siblings often live together, but most band members are not close kin. | 1 mixed |
 
-## All scores (pass 1 / pass 2)
+## Corrections after the two passes
+
+- **notifications, cause** (2026-12-25): 2 mixed became 1 mixed. While writing the claim page, each source was checked against the exact claim. The two-week trial blocked mobile internet, while calls and texts still worked, so it did not test notifications. Only one short laboratory study did. The method gives that a 1.
+- **sugar-fat, cause** (2026-12-25): 2 mixed became 1 mixed. While writing the claim page, each source was checked against the exact claim. The trial that made people overeat offered meals matched for sugar and fat, so it did not test a liking for them. What remains is a short laboratory study on how much people will pay for food. The method gives that a 1.
+
+## All scores (pass 1 / pass 2 → published)
 
 | Claim | Past | Modern | Cause | Distinct |
 |---|---|---|---|---|
-| sugar-fat | 2 / 2 | 2 / 2 | 2 / 2 | 1 / 1 |
-| sleep-light | 2 / 2 | 3 / 3 | 2 / 2 | 1 / 1 |
-| inactivity | 3 / 3 | 3 / 3 | 2 / 2 | 1 / 1 |
-| loneliness | 1 / 1 | 1 / 1 | 1 / 1 | 0 / 0 |
-| social-comparison | 1 / 1 | 2 / 2 | 2 / 2 | 0 / 0 |
-| chronic-stress | 1 / 0 | 1 / 1 | 1 / 1 | 0 / 0 |
-| snakes-cars | 2 / 2 | 3 / 3 | 1 / 1 | 1 / 0 |
-| notifications | 1 / 1 | 3 / 3 | 2 / 2 | 0 / 0 |
-| myopia | 1 / 1 | 2 / 1 | 3 / 3 | 1 / 0 |
-| allergy | 1 / 1 | 2 / 2 | 2 / 2 | 1 / 1 |
+| sugar-fat | 2 / 2 → 2 | 2 / 2 → 2 | 2 / 2 → 1 | 1 / 1 → 1 |
+| sleep-light | 2 / 2 → 2 | 3 / 3 → 3 | 2 / 2 → 2 | 1 / 1 → 1 |
+| inactivity | 3 / 3 → 3 | 3 / 3 → 3 | 2 / 2 → 2 | 1 / 1 → 1 |
+| loneliness | 1 / 1 → 1 | 1 / 1 → 1 | 1 / 1 → 1 | 0 / 0 → 0 |
+| social-comparison | 1 / 1 → 1 | 2 / 2 → 2 | 2 / 2 → 2 | 0 / 0 → 0 |
+| chronic-stress | 1 / 0 → 0 | 1 / 1 → 1 | 1 / 1 → 1 | 0 / 0 → 0 |
+| snakes-cars | 2 / 2 → 2 | 3 / 3 → 3 | 1 / 1 → 1 | 1 / 0 → 0 |
+| notifications | 1 / 1 → 1 | 3 / 3 → 3 | 2 / 2 → 1 | 0 / 0 → 0 |
+| myopia | 1 / 1 → 1 | 2 / 1 → 1 | 3 / 3 → 3 | 1 / 0 → 0 |
+| allergy | 1 / 1 → 1 | 2 / 2 → 2 | 2 / 2 → 2 | 1 / 1 → 1 |

@@ -1,0 +1,69 @@
+id: loneliness
+topic: Loneliness and distance from family
+order: 5
+question: Are we lonely because we live far from family?
+popular_version: Humans are tribal. We were made to live with our family around us, so modern life makes us lonely.
+claim: Humans evolved to live among close family, so living far from family is a main cause of loneliness today.
+bottom_line: Social connection clearly matters to people. But most members of recorded foraging groups were not close relatives, and hardly any study tests whether distance from family causes loneliness.
+observed:
+  - text: In 32 recent foraging societies, adult brothers and sisters often lived together, yet most members of a band were not close genetic relatives.
+    sources: [hill2011]
+  - text: Average loneliness among young adults rose by about half a standard deviation between 1976 and 2019.
+    sources: [buecker2021]
+  - text: Parents whose adult children had moved away reported somewhat more loneliness across ten studies. The link became weak when one influential study was removed.
+    sources: [dahal2026]
+  - text: Loneliness, social isolation and living alone were each linked to a higher chance of dying during follow-up.
+    sources: [holtlunstad2015]
+inferred:
+  - text: Humans probably depended on groups to survive, so losing social ties may have been dangerous.
+    sources: [cacioppo2014]
+  - text: People in foraging groups probably relied on others who were not relatives as well as on family.
+    sources: [hill2011]
+hypothesis:
+  - text: Loneliness may work like hunger or pain, as a signal that pushes people to repair their social ties. This idea is about connection in general, not about family.
+    sources: [cacioppo2014]
+evidence_for:
+  - text: Adult siblings often live together in foraging bands, so some close family was usually near.
+    sources: [hill2011]
+  - text: A preprint that pooled ten studies found somewhat more loneliness in parents whose children had moved away.
+    sources: [dahal2026]
+evidence_against:
+  - text: Most people in a foraging band are not close relatives. This goes against the idea that humans evolved to live only among family.
+    sources: [hill2011]
+  - text: A review of 113 countries found too little evidence to say whether loneliness has been rising worldwide.
+    sources: [surkalim2022]
+alternatives:
+  - name: Quality of ties
+    text: Feeling connected to anyone, family or not, may matter more than living near relatives. This is a plausible idea that the sources here did not test.
+    sources: []
+  - name: Life stage and social change
+    text: Loneliness rose in young adults over about four decades. The study could not say why, and it did not measure distance from family.
+    sources: [buecker2021]
+  - name: Differences between people
+    text: Twin studies suggest that differences in loneliness are partly heritable, so people in the same situation may feel it differently.
+    sources: [cacioppo2014]
+would_count_against:
+  - People with close friends nearby and family far away are no lonelier than people who live near family.
+  - Moving away from family does not raise loneliness when the same people are followed before and after the move.
+scores:
+  ancestral:
+    score: 1
+    state: mixed
+    reason: The broadest comparison of foraging societies finds that some siblings stay together, but that most band members are not close relatives.
+    sources: [hill2011]
+  modern:
+    score: 1
+    state: untested
+    reason: It seems likely that many people now live farther from family, but none of the sources here measured this against the past.
+    sources: []
+  cause:
+    score: 1
+    state: mixed
+    reason: Only one preprint tests distance from family directly. It is correlational, studies parents who stay behind, and depends heavily on a single study.
+    sources: [dahal2026]
+  distinct:
+    score: 0
+    state: untested
+    reason: No source separates the effect of family from the effect of other close ties, so there is no test that favours the family version.
+    sources: [cacioppo2014, hill2011]
+past_note: The records of foraging bands come from recent groups that were already affected by their neighbours. They are the best broad comparison available, but they are not a direct view of ancient life.

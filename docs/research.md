@@ -361,6 +361,17 @@ tell us about the past.
 - **What it can say about the past:** Says nothing about the past.
 - **What it means here:** The strongest challenge to reading the mortality data as pure cause and effect.
 
+### pontzer2018: Hunter-gatherers as models in public health
+
+- **Citation:** Pontzer, Wood, Raichlen (2018). Obesity Reviews. https://doi.org/10.1111/obr.12785
+- **Type:** review with new data
+- **What was read:** abstract only
+- **Main finding:** Reviews hunter-gatherers and other small-scale societies and reports high activity, over 100 minutes a day of moderate and vigorous activity, but total daily energy use similar to industrialized populations.
+- **Sample:** Published studies of foragers, farmers and herders, with new data from the Hadza of Tanzania.
+- **Limits:** Only the abstract was read. It does not say how many societies had activity measured with devices.
+- **What it can say about the past:** Living societies, discussed together with fossil and archaeological finds.
+- **What it means here:** Shows that high activity is not special to one foraging group.
+
 ### pontzer2012: Hunter-Gatherer Energetics and Human Obesity (critique or challenge)
 
 - **Citation:** Pontzer, Raichlen, Wood et al. (2012). PLoS ONE. https://doi.org/10.1371/journal.pone.0040503
@@ -586,7 +597,7 @@ tell us about the past.
 - **Citation:** Bethancourt, Ulrich, Almeida et al. (2021). Obesity. https://doi.org/10.1002/oby.23137
 - **Type:** field study
 - **What was read:** abstract only
-- **Main finding:** Food insecurity was common enough to study in a remote small-scale population, and its links to body fat and to a long-term stress hormone differed between children, men and women.
+- **Main finding:** Studied food insecurity in a remote small-scale population. In children, food insecurity went with more body fat, while a higher long-term stress hormone went with less. The pattern was weaker in men and absent in women.
 - **Sample:** 171 men, 164 women and 167 children.
 - **Limits:** Only the abstract was read. Cross-sectional.
 - **What it can say about the past:** A living population that is increasingly connected to markets.
@@ -680,7 +691,7 @@ tell us about the past.
 - **What it can say about the past:** Says nothing about the past.
 - **What it means here:** Shows how large the modern danger is.
 
-### who-snake: Snakebite envenoming (fact sheet)
+### who-snake: Snakebite envenoming
 
 - **Citation:** World Health Organization (2026). World Health Organization. https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming
 - **Type:** public health fact sheet
@@ -795,7 +806,7 @@ tell us about the past.
 - **Citation:** Bloomfield, Rook, Scott et al. (2016). Perspectives in Public Health. https://doi.org/10.1177/1757913916650225
 - **Type:** expert consensus review
 - **What was read:** full text opened: abstract, key results and limits read
-- **Main finding:** The authors accept that contact with microbes helps regulate immunity, but find no good evidence that household cleanliness causes allergies. They call the term hygiene hypothesis misleading and dangerous.
+- **Main finding:** The authors accept that contact with microbes helps regulate immunity, but find no confirmed evidence that personal or home cleanliness raises the risk of allergies. They call the term hygiene hypothesis misleading and dangerous.
 - **Sample:** Views of six experts plus a literature review.
 - **Limits:** Expert opinion. One author developed the rival old friends idea.
 - **What it can say about the past:** General statements about microbes humans have long lived with.

@@ -1,0 +1,65 @@
+id: notifications
+topic: Phone notifications and attention
+order: 8
+question: Do phone alerts hijack an ancient alarm?
+popular_version: A buzz in your pocket is like a rustle in the grass. Your ancient brain cannot ignore it, and it is ruining your focus.
+claim: Attention evolved to react to sudden signals, so frequent phone notifications weaken people's ability to concentrate.
+bottom_line: An alert can disturb a demanding task in the moment. Whether alerts weaken concentration in a lasting way is not known, and nothing here tests the evolutionary story.
+observed:
+  - text: Receiving phone notifications hurt performance on a demanding laboratory task, even when people did not touch the phone.
+    sources: [stothart2015]
+  - text: Blocking mobile internet for two weeks improved a computer measure of sustained attention. Calls and texts still worked, so notifications were not tested on their own.
+    sources: [castelo2025]
+  - text: Having a phone nearby had a small negative effect on working memory and no clear effect on the other abilities tested.
+    sources: [parry2022]
+inferred:
+  - text: Alerts can probably pull attention away for a short time. A lasting loss of concentration does not follow from this.
+    sources: [stothart2015]
+hypothesis:
+  - text: Attention may react to alerts because sudden signals once meant danger or opportunity. The sources here assume that old mechanisms can misfire in this way and do not test it for alerts.
+    sources: [li2017]
+evidence_for:
+  - text: A laboratory study found a direct, short-term cost of receiving a notification.
+    sources: [stothart2015]
+  - text: A two-week trial found better sustained attention without mobile internet. This is indirect support, because internet access is not the same as notifications.
+    sources: [castelo2025]
+evidence_against:
+  - text: A pooled analysis of phone presence found only one small effect, on working memory. This is a challenge to broad claims about phones, not a test of notifications.
+    sources: [parry2022]
+  - text: Himba people who had moved to town focused less narrowly than those living traditionally, but just as well when the task was engaging. Attention seems to adjust to its setting.
+    sources: [linnell2013]
+alternatives:
+  - name: Limited attention
+    text: Any mind with limited attention would lose something when it is interrupted, whatever its history. This is a plausible idea that the sources here did not test against the evolutionary one.
+    sources: []
+  - name: Adjusting to surroundings
+    text: Attention may be shaped during a person's life by a busy setting. People who move to town may also differ beforehand.
+    sources: [linnell2013]
+  - name: What the phone offers
+    text: Constant access to the internet may matter more than the alert itself.
+    sources: [castelo2025]
+would_count_against:
+  - Long experiments that remove only notifications do not change concentration.
+  - Sudden signals disturb people no more than quiet, expected messages with the same meaning.
+scores:
+  ancestral:
+    score: 1
+    state: untested
+    reason: It is reasonable that sudden signals mattered in the past, but no source here gives direct evidence about it.
+    sources: []
+  modern:
+    score: 3
+    state: supported
+    reason: Phones and their notifications did not exist in the past, so this difference is true by definition.
+    sources: [stothart2015]
+  cause:
+    score: 1
+    state: mixed
+    reason: One short laboratory study shows a cost in the moment. The longer trial blocked mobile internet, not notifications, so lasting harm from alerts is not shown.
+    sources: [stothart2015, castelo2025]
+  distinct:
+    score: 0
+    state: untested
+    reason: No distinct prediction was found. Any account in which attention is limited predicts the same effect of an interruption.
+    sources: []
+past_note: No study here looks at attention in the past. The Himba are present-day herders, and the study shows how attention can differ between two settings today.

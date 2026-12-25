@@ -1,0 +1,76 @@
+id: sugar-fat
+topic: Cravings for sugar and fat
+order: 4
+question: Did evolution give us a sweet tooth that now works against us?
+popular_version: Our ancestors hardly ever found sugar and fat, so our brains still tell us to eat all we can.
+claim: People today often eat more than they need because a liking for sweet and fatty food evolved when such food was hard to get, and it is now cheap and always available.
+bottom_line: A liking for sweet taste appears at birth and is found in many societies. The modern food environment can make people overeat, but the best trial matched meals for sugar and fat, so an evolved liking for them is not shown to be the main reason.
+observed:
+  - text: Twenty adults ate about 500 kcal a day more on an ultra-processed diet than on an unprocessed one. The meals offered were matched for calories, sugar, fat, salt and fibre.
+    sources: [hall2019]
+  - text: Newborns accept sweet tastes and reject bitter ones.
+    sources: [breslin2013]
+  - text: Nearly all warm-climate foraging societies on record eat honey, and Hadza adults rank it as their favourite food.
+    sources: [marlowe2014]
+  - text: In a laboratory, people offered more money for foods that combine fat and carbohydrate than for foods with only one of them, even when they liked the foods equally.
+    sources: [difeliceantonio2018]
+inferred:
+  - text: The liking for sweetness is probably old, because living great apes also take honey and human newborns accept sweet taste.
+    sources: [marlowe2014, breslin2013]
+  - text: Food probably matters more than low energy use for the rise in body fat, judging from a comparison of 34 populations.
+    sources: [mcgrosky2025]
+hypothesis:
+  - text: An old liking for scarce, energy-rich food may now push people to eat too much because such food is always close by.
+    sources: [breslin2013]
+evidence_for:
+  - text: The liking for sweet taste appears very early in life and across societies, as the claim needs.
+    sources: [breslin2013, marlowe2014]
+  - text: Foods rich in both fat and carbohydrate had extra reward value in a laboratory test.
+    sources: [difeliceantonio2018]
+  - text: Body fat rises with economic development. Where diet data existed, a larger share of ultra-processed food went with more body fat.
+    sources: [mcgrosky2025]
+evidence_against:
+  - text: In the best trial, people overate although the sugar and fat on offer were matched. Something else about the food must explain that difference. They also ate the ultra-processed meals faster.
+    sources: [hall2019]
+  - text: Sweet food was not missing from the past. Honey supplies a substantial share of calories for the Hadza, although the authors think early hominins collected less.
+    sources: [marlowe2014]
+  - text: One related idea, that famines selected for genes that store fat, has been strongly criticised. This challenge is indirect, because it is about storing fat and not about liking sweet or fatty food.
+    sources: [speakman2008]
+alternatives:
+  - name: How the food is made
+    text: Eating speed, texture and energy density may lead to overeating whatever the amount of sugar and fat. The trial could not say which feature mattered.
+    sources: [hall2019]
+  - name: Lack of selection against obesity
+    text: Some people may gain weight easily because nothing selected strongly against it, not because it was once useful. This is also a hypothesis.
+    sources: [speakman2008]
+  - name: Learning
+    text: Early likes and dislikes can be reversed by experience, so habits and culture also shape what people want to eat.
+    sources: [breslin2013]
+  - name: Price and marketing
+    text: Cheap, heavily advertised food could increase eating without any special evolved liking. This is a plausible idea that the sources here did not test.
+    sources: []
+would_count_against:
+  - People overeat just as much when only texture, eating speed and price change and the sweet and fatty taste stays the same.
+  - Societies with plenty of sweet and fatty food for many generations show no tendency to overeat it.
+scores:
+  ancestral:
+    score: 2
+    state: supported
+    reason: Living apes, many foraging societies and newborns all point to an old liking for sweetness. How hard sweet and fatty food was to get is less certain.
+    sources: [marlowe2014, breslin2013]
+  modern:
+    score: 2
+    state: supported
+    reason: Ultra-processed food was compared across 25 populations and rises together with body fat. Total food intake was estimated, not measured directly.
+    sources: [mcgrosky2025]
+  cause:
+    score: 1
+    state: mixed
+    reason: A trial shows that modern food can cause overeating, but it matched the sugar and fat on offer, so it does not test this claim. A short laboratory study of food reward gives weak support.
+    sources: [hall2019, difeliceantonio2018]
+  distinct:
+    score: 1
+    state: mixed
+    reason: A liking for sweetness at birth fits the evolutionary account. The strongest trial points to other features of food, which rival explanations also predict.
+    sources: [breslin2013, hall2019]
+past_note: Living foragers and great apes show that sweet food is widely liked. They cannot show how often ancient humans found it. The Hadza use tools and trade that differ from those of the distant past.

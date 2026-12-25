@@ -174,6 +174,8 @@ def compare():
 
 
 def about():
+    _, sources = get_data()
+    abstract_only = sum(s["access"] == "abstract" for s in sources.values())
     st.title("How the ratings work")
     notice()
     st.markdown(
@@ -189,7 +191,7 @@ def about():
     st.markdown(
         "- An AI system chose the sources, wrote the summaries and gave the ratings. It rated every claim twice, but "
         "the second time was not blind, so agreement between the two does not prove the ratings are right.\n"
-        "- About half of the sources were read only as abstracts. Each source shows what was read.\n"
+        f"- {abstract_only} of the {len(sources)} sources were read only as abstracts. Each source shows what was read.\n"
         "- Sources came from targeted searches, not a systematic review. Important studies may be missing.\n"
         "- Present-day hunter-gatherers and farmers are modern people, not copies of ancient humans."
     )

@@ -32,8 +32,8 @@ evidence_for:
 evidence_against:
   - text: Among 22,750 Finnish twins, active groups had at most a 7% lower risk of death after other habits were counted. The authors think shared genes and early illness explain much of the usual link.
     sources: [kankaanpaa2025]
-  - text: Hadza adults use about the same total energy a day as Westerners of the same body size, so low activity is a weak explanation for obesity.
-    sources: [pontzer2012, mcgrosky2025]
+  - text: Rest is not new. Hadza adults rested about as many hours a day as people in industrial societies, so the simple idea that sitting is unnatural does not hold.
+    sources: [raichlen2020]
 alternatives:
   - name: Illness comes first
     text: People who are already unwell move less, so inactivity can be a sign of poor health as well as a cause.
@@ -51,8 +51,8 @@ scores:
   ancestral:
     score: 3
     state: supported
-    reason: Fossil anatomy and measurements in several living societies agree that people regularly walked long distances.
-    sources: [carta-activity, raichlen2017]
+    reason: Fossil anatomy points to regular long-distance walking, and a review of foragers and other small-scale societies reports high daily activity.
+    sources: [carta-activity, pontzer2018, raichlen2017]
   modern:
     score: 3
     state: supported
@@ -67,5 +67,5 @@ scores:
     score: 1
     state: untested
     reason: The idea that active resting postures protect health is a distinct prediction, but its effect on health has not been tested in these sources. Ordinary biology predicts the rest.
-    sources: [raichlen2020, pontzer2012]
+    sources: [raichlen2020]
 past_note: The Hadza and Tsimane are present-day peoples. The Tsimane farm and hunt with guns, and both groups face infections and conditions that differ from the past. Fossils give separate, more direct evidence about ancient bodies.

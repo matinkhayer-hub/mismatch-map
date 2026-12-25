@@ -1,27 +1,15 @@
 """Compare the two rating passes and write docs/rating_report.md."""
+import sys
 from pathlib import Path
 
-import yaml
-
-ROOT = Path(__file__).resolve().parent.parent
-QUESTIONS = ["ancestral", "modern", "cause", "distinct"]
-
-
-def load(name):
-    return yaml.safe_load((ROOT / "data" / name).read_text(encoding="utf-8"))
-
-
-def final_rating(first, second):
-    """The lower score wins. If only the labels differ, publish 'mixed'."""
-    if first["score"] != second["score"]:
-        lower = min(first, second, key=lambda r: r["score"])
-        return lower["score"], lower["state"]
-    state = first["state"] if first["state"] == second["state"] else "mixed"
-    return first["score"], state
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from mismatch_map.data import QUESTIONS, ROOT  # noqa: E402
+from mismatch_map.ratings import final_rating, load_corrections, load_passes, published_ratings  # noqa: E402
 
 
 def build():
-    one, two = load("ratings_pass1.yaml"), load("ratings_pass2.yaml")
+    one, two = load_passes()
+    published = published_ratings()
     pairs = [(c, q) for c in one for q in QUESTIONS]
     score_diffs = [(c, q) for c, q in pairs if one[c][q]["score"] != two[c][q]["score"]]
     label_diffs = [
@@ -50,14 +38,21 @@ def build():
     ]
     for c, q in score_diffs + label_diffs:
         a, b = one[c][q], two[c][q]
-        score, state = final_rating(a, b)
+        final = final_rating(a, b)
         lines.append(
             f"| {c} | {q} | {a['score']} {a['state']}. {a['note']} | {b['score']} {b['state']}. {b['note']} "
-            f"| {score} {state} |"
+            f"| {final['score']} {final['state']} |"
         )
-    lines += ["", "## All scores (pass 1 / pass 2)", "", "| Claim | Past | Modern | Cause | Distinct |", "|---|---|---|---|---|"]
+    lines += ["", "## Corrections after the two passes", ""]
+    for item in load_corrections():
+        old, new = item["from"], item["to"]
+        lines.append(
+            f"- **{item['claim']}, {item['question']}** ({item['date']}): {old['score']} {old['state']} became "
+            f"{new['score']} {new['state']}. {item['why']}"
+        )
+    lines += ["", "## All scores (pass 1 / pass 2 → published)", "", "| Claim | Past | Modern | Cause | Distinct |", "|---|---|---|---|---|"]
     for c in one:
-        lines.append(f"| {c} | " + " | ".join(f"{one[c][q]['score']} / {two[c][q]['score']}" for q in QUESTIONS) + " |")
+        lines.append(f"| {c} | " + " | ".join(f"{one[c][q]['score']} / {two[c][q]['score']} → {published[c][q]['score']}" for q in QUESTIONS) + " |")
     return "\n".join(lines) + "\n"
 
 
