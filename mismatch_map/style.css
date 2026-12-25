@@ -21,8 +21,8 @@
 .stApp [data-testid="stMarkdownContainer"] > p, .stApp [data-testid="stMarkdownContainer"] > ul {max-width: 44rem}
 .stApp [data-testid="stMarkdownContainer"] a {color: var(--accent); text-underline-offset: .18em}
 .stApp a:focus-visible {outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px}
-.stApp [data-testid="stCaptionContainer"] {color: var(--soft)}
-.stApp [data-testid="stCaptionContainer"] p {color: inherit; opacity: 1}
+.stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stCaptionContainer"] * {color: var(--soft) !important; opacity: 1 !important}
+.stApp [data-testid="stExpander"] summary p {max-width: none}
 .mm-item {margin: 0 0 1rem; max-width: 44rem}
 .mm-cite {font-size: .86rem; white-space: nowrap}
 
