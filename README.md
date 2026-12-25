@@ -25,10 +25,10 @@ shows, for ten such claims, how good the evidence is and what else could explain
 You need [Python](https://www.python.org/downloads/) 3.9 or newer and [Git](https://git-scm.com/downloads). You need the
 internet to install, but not to use the explorer. There is no account and no API key.
 
-1. Copy the project to your computer. Replace the address with the one shown by the green "Code" button on GitHub:
+1. Copy the project to your computer:
 
    ```bash
-   git clone <address of this repository> mismatch-map
+   git clone https://github.com/matinkhayer-hub/mismatch-map.git
    cd mismatch-map
    ```
 
