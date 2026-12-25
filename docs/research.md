@@ -383,6 +383,17 @@ tell us about the past.
 - **What it can say about the past:** One living group used to form a hypothesis.
 - **What it means here:** Shows that rest itself is not new, which narrows the mismatch claim.
 
+### edwards2023: Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials
+
+- **Citation:** Edwards, Deenmamode, Griffiths et al. (2023). British Journal of Sports Medicine. https://doi.org/10.1136/bjsports-2022-106503
+- **Type:** meta-analysis of randomized trials
+- **What was read:** abstract only
+- **Main finding:** Programmes of regular exercise lowered resting blood pressure in randomized trials. Aerobic training lowered the upper value by about 4.5 mm Hg on average.
+- **Sample:** 270 trials, 15,827 participants.
+- **Limits:** Only the abstract was read. Blood pressure is a risk factor, not heart disease or death itself.
+- **What it can say about the past:** Says nothing about the past.
+- **What it means here:** Experimental evidence that activity changes a cause of heart disease.
+
 ### cacioppo2014: Evolutionary mechanisms for loneliness
 
 - **Citation:** Cacioppo, Cacioppo, Boomsma (2014). Cognition & Emotion. https://doi.org/10.1080/02699931.2013.837379
@@ -448,6 +459,17 @@ tell us about the past.
 - **Limits:** Only the abstract was read. Observational, and earlier poor health influenced the results.
 - **What it can say about the past:** Says nothing about the past.
 - **What it means here:** Shows that social disconnection matters today. It does not test distance from family.
+
+### dahal2026: Migration of Young Children and its Effect on Loneliness of Left Behind Parents: An Integrative Review with Meta-Analysis
+
+- **Citation:** Dahal, Subedi, Bhadra et al. (2026). Research Square (preprint). https://doi.org/10.21203/rs.3.rs-12021882/v1
+- **Type:** meta-analysis, preprint
+- **What was read:** abstract only
+- **Main finding:** Parents whose adult children had moved away reported somewhat more loneliness. The link became weak once one influential study was removed.
+- **Sample:** Ten quantitative studies in the pooled analysis.
+- **Limits:** Only the abstract was read. Not peer reviewed yet, correlational, and about parents who stay, not people who leave.
+- **What it can say about the past:** Says nothing about the past.
+- **What it means here:** The only source here that directly tests distance from family.
 
 ### mccomb2023: A Meta-Analysis of the Effects of Social Media Exposure to Upward Comparison Targets on Self-Evaluations and Emotions
 
